@@ -1,13 +1,17 @@
-﻿"""
-Pexels自然・癒し系背景動画取得モジュール (Nature Background Video Downloader)
+"""
+Pexels子犬・子猫背景動画取得モジュール (Puppy/Kitten Background Video Downloader)
 
 【設計方針】
 1. 台本（ナレーション・字幕・テーマ順序・タイトル）は一切変更せず100%維持する。
-2. 背景動画は、医療・リハビリ・人物・人工物・トレーニング映像を完全に排除し、
-   「若葉・新緑・森・木漏れ日・青空・草原・花・水面・山」等の高品質な自然・癒し系映像のみを自動取得する。
-3. 自然系キーワードプールから動的に検索し、除外フィルター（人物/医療/ジム/建物/CG等）を通過した候補からランダム選定する。
-4. 過去に使用した動画IDを state/used_video_ids.json に記録し、重複使用を防止する。
-5. 自然系以外の動画への妥協フォールバックは禁止し、多段階の自然系クエリ探索を行う。
+2. 背景動画は犬・猫だけ（子犬・子猫を優先し、難しい時は大人の犬・猫も可）。
+   台本の animal（puppy/kitten）に合わせ、URLスラッグまたはタグに
+   puppy/puppies/dog/dogs（犬）・kitten/kittens/cat/cats（猫）の語が
+   明確に含まれる動画だけを採用する。検索結果をそのまま信じない。
+3. 人物・他の動物・物体・CG等を示す語がスラッグ/タグにある動画は除外する。
+4. 縦型（高さ>幅・高さ1280以上）のMP4があり、長さ15秒以上の動画だけを採用する。
+5. 条件に合う動画がなければ、無関係な動画で代用せず失敗として止める（投稿しない）。
+6. 過去に使用した動画IDを state/used_video_ids.json に記録し、重複使用を避ける
+   （未使用が無い場合のみ、条件を満たす既使用動画の再利用を許す）。
 """
 
 import os
@@ -26,66 +30,70 @@ USED_VIDEOS_JSON = os.path.join(STATE_DIR, 'used_video_ids.json')
 MAX_USED_HISTORY = 60
 
 # ==============================================================================
-# 自然・癒し系検索キーワードプール（厳選された高品質な自然映像クエリ）
+# 子犬・子猫検索キーワードプール（台本の animal に合わせて使い分ける）
 # ==============================================================================
-NATURE_QUERY_POOLS = [
-    # 若葉・新緑・木漏れ日・森
-    "fresh green leaves sunlight",
-    "sunlight through forest trees",
-    "peaceful green forest canopy",
-    "green leaves moving in wind",
-    "young green leaves sunny day",
-    "green tree branches breeze nature",
-    "serene forest walk sunlight",
-    
-    # 青空・白い雲・空
-    "blue sky white clouds timelapse",
-    "clear blue sky summer sunny day",
-    "peaceful sky sun rays nature",
-    "fluffy white clouds blue sky",
-    
-    # 草原・花・自然の風
-    "green meadow grass in breeze",
-    "blooming wild flowers sunny field",
-    "peaceful green field nature landscape",
-    "flowers meadow gentle wind",
-    
-    # 水面・湖・川・穏やかな波
-    "calm lake water reflection nature",
-    "peaceful river water flowing forest",
-    "gentle ocean waves sunny beach",
-    "calm sea water ripple sunlight",
-    "crystal clear mountain stream nature",
-    
-    # 山・朝の光・穏やかな風景
-    "peaceful mountain landscape sunrise",
-    "morning sunlight nature landscape",
-    "green hills landscape blue sky sunny",
-    "relaxing nature scenic view serene"
-]
+ANIMAL_QUERY_POOLS = {
+    "puppy": [
+        "cute puppy playing",
+        "little puppy running",
+        "puppy playing grass",
+        "baby puppy cute",
+        "puppy playing home",
+        "happy puppy outdoors",
+        "dog playing outdoors",
+        "happy dog running",
+    ],
+    "kitten": [
+        "cute kitten playing",
+        "little kitten playing",
+        "kitten playing home",
+        "baby kitten cute",
+        "kitten playing grass",
+        "happy kitten indoors",
+        "cat playing home",
+        "happy cat indoors",
+    ],
+}
+
+# 採用に必須の語（スラッグまたはタグに含まれること）。
+# 子犬・子猫（puppy/kitten）を優先し、大人の犬・猫（dog/cat）も可とする。
+PREFERRED_ANIMAL_WORDS = {
+    "puppy": {"puppy", "puppies"},
+    "kitten": {"kitten", "kittens"},
+}
+REQUIRED_ANIMAL_WORDS = {
+    "puppy": {"puppy", "puppies", "dog", "dogs"},
+    "kitten": {"kitten", "kittens", "cat", "cats"},
+}
 
 # ==============================================================================
 # 不適切映像の除外キーワード（人物・医療・ジム・人工物・CG等）
 # ==============================================================================
 EXCLUSION_WORDS = [
-    # 人物・顔・医療
+    # 人物・顔・手・医療
     "doctor", "patient", "nurse", "hospital", "clinic", "medical", "surgery",
     "face", "portrait", "woman", "women", "man", "men", "girl", "boy", "person", "people",
-    "model", "talking", "elderly", "senior", "human", "body", "hands", "feet", "head",
-    
-    # フィットネス・トレーニング・スポーツ
-    "gym", "fitness", "workout", "bodybuilding", "exercise", "training",
-    "muscle", "athlete", "weight", "running", "jogging", "sports", "yoga", "crossfit",
-    "stretching", "pushup", "squat",
-    
-    # 人工物・都市・乗り物・機械
-    "building", "city", "street", "car", "traffic", "office", "computer",
-    "phone", "laptop", "room", "indoor", "house", "road", "train", "machine", "factory",
-    "desk", "screen", "technology", "urban",
-    
-    # CG・アニメーション・不適切映像
-    "animation", "3d", "cg", "render", "abstract", "neon", "commercial",
-    "dark", "nightclub", "horror", "blood", "fire", "smoke", "creepy"
+    "model", "talking", "elderly", "senior", "human", "hand", "hands", "feet", "head",
+    "child", "children", "kid", "kids", "owner", "holding", "hugging", "kissing",
+    "body", "legs", "arms", "fingers", "selfie", "couple", "family", "mother", "father",
+
+    # 子犬・子猫以外の動物
+    "horse", "horses", "bird", "birds", "parrot", "fish", "rabbit", "hamster",
+    "snake", "frog", "bear", "lion", "tiger", "elephant", "monkey", "pig", "cow",
+    "sheep", "goat", "deer", "fox", "wolf", "duck", "chicken", "turtle", "spider",
+    "insect", "butterfly", "bee", "shark", "whale", "dolphin", "penguin", "owl",
+    "squirrel", "mouse", "rat", "lizard", "crocodile", "giraffe", "zebra", "kangaroo",
+    "panda", "koala", "camel", "donkey", "pony", "goose", "swan", "peacock",
+
+    # フィットネス・スポーツ・乗り物・機械・都市
+    "gym", "fitness", "workout", "exercise", "training", "sports", "yoga",
+    "car", "traffic", "office", "computer", "phone", "laptop", "train", "machine",
+    "factory", "desk", "screen", "technology", "urban", "city", "street", "building",
+
+    # CG・アニメーション・不適切映像・物体のみの映像
+    "animation", "animated", "cartoon", "3d", "cg", "render", "abstract", "neon",
+    "commercial", "dark", "nightclub", "horror", "blood", "fire", "smoke", "creepy",
+    "toy", "plush", "statue", "drawing", "painting", "costume", "mascot",
 ]
 
 def load_used_video_ids():
@@ -118,24 +126,38 @@ def save_used_video_id(video_id):
     except Exception as e:
         print(f"[PEXELS WARNING] Failed to save {USED_VIDEOS_JSON}: {e}")
 
-def check_exclusion(video):
-    """動画が不適切キーワード（人物/医療/ジム/建物/CG等）を含んでいないか判定する"""
+def _video_words(video):
+    """URLスラッグとタグから単語集合を取り出す"""
     url = video.get("url", "").lower()
     slug = url.split("/video/")[-1].rsplit("-", 1)[0] if "/video/" in url else url
     words = set(re.findall(r'[a-z0-9]+', slug.lower()))
-    
-    for ng in EXCLUSION_WORDS:
-        if ng in words:
-            return False, f"NG word '{ng}' in URL slug: '{slug}'"
-            
     tags = video.get("tags", [])
     if isinstance(tags, list):
         for t in tags:
-            tag_words = set(re.findall(r'[a-z0-9]+', str(t).lower()))
-            for ng in EXCLUSION_WORDS:
-                if ng in tag_words:
-                    return False, f"NG word '{ng}' in tag: '{t}'"
-                    
+            words |= set(re.findall(r'[a-z0-9]+', str(t).lower()))
+    return slug, words
+
+def check_animal_video(video, animal):
+    """
+    子犬・子猫動画として採用できるか判定する。
+    - 必須: スラッグ/タグに puppy/puppies/dog/dogs（犬）または kitten/kittens/cat/cats（猫）を含む
+    - 除外: 人物・他の動物・物体・CG等を示す語を含む
+    """
+    slug, words = _video_words(video)
+    required = REQUIRED_ANIMAL_WORDS.get(animal, set())
+    if not (words & required):
+        return False, f"No required {animal} word in slug/tags: '{slug}'"
+    for ng in EXCLUSION_WORDS:
+        if ng in words:
+            return False, f"NG word '{ng}' in slug/tags: '{slug}'"
+    return True, "OK"
+
+def check_exclusion(video):
+    """後方互換: 除外語のみの判定"""
+    slug, words = _video_words(video)
+    for ng in EXCLUSION_WORDS:
+        if ng in words:
+            return False, f"NG word '{ng}' in slug/tags: '{slug}'"
     return True, "OK"
 
 def get_target_theme_and_sync():
@@ -168,26 +190,30 @@ def get_target_theme_and_sync():
     return theme
 
 def select_best_video_file(video):
-    """動画からShortsに最適なMP4ファイルを選択する"""
-    video_files = video.get('video_files', [])
-    # 1. 縦型解像度（高さ1280以上）のmp4
-    for vf in video_files:
-        if vf.get('file_type') == 'video/mp4' and vf.get('height', 0) >= 1280:
-            return vf
-    # 2. HD mp4
-    for vf in video_files:
-        if vf.get('quality') == 'hd' and vf.get('file_type') == 'video/mp4':
-            return vf
-    # 3. 任意のmp4
-    for vf in video_files:
-        if vf.get('file_type') == 'video/mp4':
-            return vf
-    return None
+    """動画からShortsに最適な縦型MP4ファイルを選択する（縦型でなければ採用しない）"""
+    candidates = []
+    for vf in video.get('video_files', []):
+        if vf.get('file_type') != 'video/mp4':
+            continue
+        w, h = vf.get('width') or 0, vf.get('height') or 0
+        # 縦型9:16に合うこと: 高さ1280以上かつ高さ>幅
+        if h >= 1280 and h > w:
+            candidates.append(vf)
+    if not candidates:
+        return None
+    # 1080x1920に最も近いものを優先
+    candidates.sort(key=lambda vf: abs((vf.get('height') or 0) - 1920))
+    return candidates[0]
 
-def fetch_nature_background_video(output_file_path):
+def fetch_animal_background_video(output_file_path, animal):
     """
-    自然・癒し系キーワードプールから厳選された高品質な背景動画を取得する。
+    台本の animal（puppy/kitten）に合う子犬・子猫動画だけを取得する。
+    条件に合う動画がなければ、無関係な動画で代用せず失敗として止める。
     """
+    if animal not in ANIMAL_QUERY_POOLS:
+        print(f"[PEXELS ERROR] Unknown animal '{animal}'. Aborting (no substitute video).", file=sys.stderr)
+        sys.exit(1)
+
     api_key = os.environ.get('PEXELS_API_KEY')
     if not api_key:
         try:
@@ -202,107 +228,82 @@ def fetch_nature_background_video(output_file_path):
         print("[PEXELS ERROR] PEXELS_API_KEY is not set.", file=sys.stderr)
         sys.exit(1)
 
-    headers = {
-        "Authorization": api_key
-    }
-
+    headers = {"Authorization": api_key}
     used_video_ids = load_used_video_ids()
-    print(f"[PEXELS NATURE] Loaded {len(used_video_ids)} previously used video IDs.")
+    print(f"[PEXELS {animal.upper()}] Loaded {len(used_video_ids)} previously used video IDs.")
 
-    # 検索クエリプールをシャッフルして多様性を確保
-    queries = list(NATURE_QUERY_POOLS)
+    queries = list(ANIMAL_QUERY_POOLS[animal])
     random.shuffle(queries)
 
-    chosen_file = None
-    selected_video = None
-    matched_query = None
+    unused_candidates = []
+    used_candidates = []
+    seen_ids = set()
 
     for q in queries:
-        print(f"[PEXELS SEARCH] Searching nature query: '{q}' (portrait mode)...")
-        url = f"https://api.pexels.com/videos/search?query={requests.utils.quote(q)}&per_page=15&orientation=portrait"
-
-        try:
-            res = requests.get(url, headers=headers, timeout=15)
-            res.raise_for_status()
-            data = res.json()
-            videos = data.get('videos', [])
-
-            if not videos:
-                continue
-
-            valid_candidates = []
-            for v in videos:
-                v_id = v.get('id')
-                dur = v.get('duration', 0)
-
-                # 条件1: 10秒以上の長さ
-                if dur < 10:
-                    continue
-
-                # 条件2: 不適切動画（人物/医療/ジム/CG等）の除外
-                is_ok, reason = check_exclusion(v)
-                if not is_ok:
-                    print(f"  [EXCLUDED] Video {v_id}: {reason}")
-                    continue
-
-                # 条件3: 過去使用動画の重複除外
-                if v_id in used_video_ids:
-                    print(f"  [DUPLICATE SKIPPED] Video {v_id} was recently used.")
-                    continue
-
-                # 条件4: 最適なMP4ファイルが存在するか
-                vf = select_best_video_file(v)
-                if not vf:
-                    continue
-
-                valid_candidates.append((v, vf))
-
-            if valid_candidates:
-                # 自然系として適切な候補の中からランダムに1本を選択
-                selected_candidate = random.choice(valid_candidates)
-                selected_video, chosen_file = selected_candidate
-                matched_query = q
-                print(f"[PEXELS MATCH] Selected nature video {selected_video.get('id')} from {len(valid_candidates)} valid candidates with query '{q}'!")
-                break
-
-        except Exception as e:
-            print(f"[PEXELS WARNING] Search error for query '{q}': {e}. Trying next...")
-            continue
-
-    # フォールバック：万一全クエリで未使用動画が見つからなかった場合、過去ID制限を解除して自然系から再選定
-    if not selected_video or not chosen_file:
-        print("[PEXELS FALLBACK] All queries exhausted with unused IDs. Relaxing duplicate filter for nature videos...")
-        for q in queries:
-            url = f"https://api.pexels.com/videos/search?query={requests.utils.quote(q)}&per_page=15&orientation=portrait"
+        for page in (1, 2, 3):
+            print(f"[PEXELS SEARCH] Searching {animal} query: '{q}' page {page} (portrait mode)...")
+            url = (f"https://api.pexels.com/videos/search?query={requests.utils.quote(q)}"
+                   f"&per_page=80&page={page}&orientation=portrait")
             try:
                 res = requests.get(url, headers=headers, timeout=15)
                 res.raise_for_status()
                 videos = res.json().get('videos', [])
-                valid_candidates = []
-                for v in videos:
-                    if v.get('duration', 0) >= 10 and check_exclusion(v)[0] and select_best_video_file(v):
-                        valid_candidates.append((v, select_best_video_file(v)))
-                if valid_candidates:
-                    selected_video, chosen_file = random.choice(valid_candidates)
-                    matched_query = q
-                    break
-            except Exception:
+            except Exception as e:
+                print(f"[PEXELS WARNING] Search error for query '{q}' page {page}: {e}. Trying next...")
                 continue
+            if not videos:
+                break
+            for v in videos:
+                v_id = v.get('id')
+                if v_id in seen_ids:
+                    continue
+                seen_ids.add(v_id)
+                # 条件1: 15秒以上の長さ（15秒Shortsに足りること）
+                if v.get('duration', 0) < 15:
+                    continue
+                # 条件2: 子犬・子猫の必須語あり＋人物/他の動物/物体等の除外語なし
+                is_ok, reason = check_animal_video(v, animal)
+                if not is_ok:
+                    print(f"  [EXCLUDED] Video {v_id}: {reason}")
+                    continue
+                # 条件3: 縦型MP4ファイルが存在すること
+                vf = select_best_video_file(v)
+                if not vf:
+                    print(f"  [EXCLUDED] Video {v_id}: no portrait MP4 (height>=1280, height>width)")
+                    continue
+                _, _words = _video_words(v)
+                _preferred = bool(_words & PREFERRED_ANIMAL_WORDS.get(animal, set()))
+                if v_id in used_video_ids:
+                    used_candidates.append((v, vf, q, _preferred))
+                else:
+                    unused_candidates.append((v, vf, q, _preferred))
+            # 未使用候補が十分集まったら探索を打ち切る
+            if len(unused_candidates) >= 10:
+                break
+        if len(unused_candidates) >= 10:
+            break
 
-    if not selected_video or not chosen_file:
-        print("[PEXELS ERROR] Failed to find any suitable nature video. Aborting.", file=sys.stderr)
+    # 優先順位: 未使用の子犬・子猫 > 既使用の子犬・子猫 > 未使用の大人 > 既使用の大人。
+    # 無関係動画への妥協はしない。
+    pool = ([c for c in unused_candidates if c[3]] or [c for c in used_candidates if c[3]]
+            or unused_candidates or used_candidates)
+    if not pool:
+        print(f"[PEXELS ERROR] No suitable {animal} video found "
+              f"(required word + no NG words + portrait + >=15s). "
+              f"Aborting without substitute video; this post is skipped.", file=sys.stderr)
         sys.exit(1)
 
+    selected_video, chosen_file, matched_query, is_preferred = random.choice(pool)
     download_url = chosen_file.get('link')
     video_id = selected_video.get('id')
     video_url = selected_video.get('url')
     dur = selected_video.get('duration')
     w, h = chosen_file.get('width'), chosen_file.get('height')
 
-    print(f"[PEXELS SUCCESS] Query: '{matched_query}'")
+    print(f"[PEXELS SUCCESS] Animal: {animal} (puppy/kitten preferred: {is_preferred}), Query: '{matched_query}'")
     print(f"[PEXELS SUCCESS] Video ID: {video_id}, Duration: {dur}s, Resolution: {w}x{h}")
     print(f"[PEXELS SUCCESS] Video URL: {video_url}")
-    print("Downloading nature video from Pexels API...")
+    print(f"Downloading {animal} video from Pexels API...")
 
     res = requests.get(download_url, stream=True, timeout=30)
     res.raise_for_status()
@@ -315,14 +316,13 @@ def fetch_nature_background_video(output_file_path):
 
     file_size = os.path.getsize(output_file_path)
     print(f"Download complete: {os.path.abspath(output_file_path)} ({file_size:,} bytes)")
-
-    # 採用された動画IDを記録
     save_used_video_id(video_id)
 
 def main():
-    get_target_theme_and_sync()
+    theme = get_target_theme_and_sync()
+    animal = theme.get('animal', '')
     output_file_path = os.path.join(OUTPUT_DIR, 'pexels_test.mp4')
-    fetch_nature_background_video(output_file_path)
+    fetch_animal_background_video(output_file_path, animal)
 
 if __name__ == '__main__':
     main()

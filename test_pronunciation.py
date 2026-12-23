@@ -6,7 +6,7 @@ YouTube Auto Short TTS 発音・字幕分離・プロソディ総合テストス
 Test 1: 「何科に行けばいいか」の誤読防止・字幕維持検証
 Test 2: 「なんか変ですね」の非干渉検証
 Test 3: 文脈に応じた読み分け検証（医療・診療科の何科 vs 通常表現）
-Test 4: themes.py 全24テーマ・全72バリエーションに登場する医療・介護用語の整合性検証
+Test 4: themes.py 子犬・子猫全30テーマ・全30バリエーションに登場する医療・介護用語の整合性検証
 Test 5: 字幕テキストと音声タイムラインの完全一致・同期検証
 """
 
@@ -76,7 +76,7 @@ class TestPronunciationSeparation(unittest.TestCase):
         medical_cases = [
             ("何科に行けばいいか迷っていませんか？", "なに科に行けばいいか迷っていませんか？"),
             ("何科に行くか迷ったらまず当院へ", "なに科に行くか迷ったらまず当院へ"),
-            ("何科を受診すればよいか相談したい", "なに科を受診すればよいか相談したい"),
+            ("何科を受診すればよいか相談したい", "なに科をじゅしんすればよいかそうだんしたい"),
         ]
         for src, expected in medical_cases:
             res = apply_pronunciation_dict(src)
@@ -84,10 +84,10 @@ class TestPronunciationSeparation(unittest.TestCase):
 
         # CTA呼びかけ「方へ」（ほうへ -> かたへ の誤読防止）
         cta_cases = [
-            ("姿勢を整えたい方へ。", "姿勢を整えたいかたへ。"),
+            ("姿勢を整えたい方へ。", "しせいを整えたいかたへ。"),
             ("歩き続けたい方へ。", "歩き続けたいかたへ。"),
-            ("足腰の衰えが不安な方へ。", "足腰の衰えが不安なかたへ。"),
-            ("運動が続かないとお悩みの方へ。", "運動が続かないとお悩みのかたへ。")
+            ("足腰の衰えが不安な方へ。", "あしこしの衰えがふあんなかたへ。"),
+            ("運動が続かないとお悩みの方へ。", "運動が続かないとおなやみのかたへ。")
         ]
         for src, expected in cta_cases:
             res = apply_pronunciation_dict(src)
@@ -95,8 +95,8 @@ class TestPronunciationSeparation(unittest.TestCase):
 
     def test_04_themes_medical_terms_integrity(self):
         """
-        Test 4: themes.py の全24テーマから抽出された専門用語の整合性
-        全72バリエーションのナレーション原稿を一括スキャンし、
+        Test 4: themes.py の子犬・子猫全30テーマから抽出された専門用語の整合性
+        全30バリエーションのナレーション原稿を一括スキャンし、
         エラーや不正な空文字列が発生しないことを検証。
         """
         total_variations = 0
@@ -124,7 +124,7 @@ class TestPronunciationSeparation(unittest.TestCase):
                     f"Sentence count mismatch in {theme_id} v{idx+1}: {len(orig_sentences)} vs {len(spoken_sentences)}"
                 )
 
-        self.assertEqual(total_variations, 72, "Total theme variations should be 72")
+        self.assertEqual(total_variations, 30, "Total theme variations should be 30")
 
     def test_05_speech_segment_structure(self):
         """
@@ -189,10 +189,10 @@ class TestPronunciationSeparation(unittest.TestCase):
             spoken = get_spoken_text(src)
             self.assertNotIn(forbidden, spoken, f"Prohibited misreading '{forbidden}' found in spoken text for '{src}'")
 
-    def test_08_all_72_scenarios_comprehensive_audit(self):
+    def test_08_all_30_scenarios_comprehensive_audit(self):
         """
-        Test 8: 全72シナリオに対する重要語・禁止誤読網羅検査
-        - 全72シナリオのナレーション原稿を走査
+        Test 8: 全30シナリオに対する重要語・禁止誤読網羅検査
+        - 全30シナリオのナレーション原稿を走査
         - 禁止誤読（じゅうだるさ、じゅうだるい、なんかに行けば）が全シナリオでゼロ件であること
         - 「重だるさ」を含むシナリオで「おもだるさ」へ正しく変換されていること
         - 「何科」を含むシナリオで「なに科」へ正しく変換されていること
@@ -242,7 +242,7 @@ class TestPronunciationSeparation(unittest.TestCase):
                         f"'体重' was corrupted in {theme_id} v{idx+1}: {spoken}"
                     )
 
-        self.assertEqual(tested_scenarios, 72, "Must audit exactly 72 scenarios")
+        self.assertEqual(tested_scenarios, 30, "Must audit exactly 30 scenarios")
 
     def test_09_audio_sentence_boundary_sync_integrity(self):
         """

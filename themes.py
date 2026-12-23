@@ -13,1137 +13,722 @@ CTA_VARIATIONS = [
 ]
 
 THEMES = [
-    # =========================================================================
-    # カテゴリー1: 理念・全体方針 (全3本)
-    # =========================================================================
     {
-        "theme_id": "theme_1_1",
-        "category": "理念",
-        "title": "痛みの先にある生活 #Shorts",
+        "theme_id": "puppy_kitten_01",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "朝起きて、まず伸びをしていますか #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "痛みの緩和はゴールではなく生活再建のスタートという視点",
-                "narration_template": "痛みを和らげること。それはゴールではなく、スタートです。西田医院では、あなたが笑顔で暮らせるよう一緒に考えます。{cta}",
-                "bg_query": "medical consultation doctor clinic",
-                "bg_queries": [
-                    "medical consultation doctor clinic",
-                    "doctor talking with senior patient clinic",
-                    "healthcare professional consulting elderly"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "痛みがなくなった後の理想の暮らしに問いかける視点",
-                "narration_template": "痛みが軽くなったら、どんな毎日を過ごしたいですか？西田医院は、あなたが笑顔で暮らす未来を一緒にサポートします。{cta}",
-                "bg_query": "senior smiling doctor consultation",
-                "bg_queries": [
-                    "senior smiling doctor consultation",
-                    "elderly woman talking happily doctor",
-                    "senior patient consultation clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "生活背景まで見つめる医療がもたらす安心感",
-                "narration_template": "治療の先にある、生き生きとした暮らしを支えたい。生活の背景まで丁寧に見つめ、寄り添う医療を届けます。{cta}",
-                "bg_query": "doctor listening patient clinic",
-                "bg_queries": [
-                    "doctor listening patient clinic",
-                    "caring doctor consultation senior",
-                    "warm healthcare clinic consultation"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_1_2",
-        "category": "理念",
-        "title": "医療と介護をつなぐ理由 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "医療単体では支えきれない日常を介護と一体化する視点",
-                "narration_template": "医療だけでは生活を支えきれません。だから私たちは、医療と介護をひとつにつなげています。{cta}",
-                "bg_query": "doctor with senior patient care",
-                "bg_queries": [
-                    "doctor with senior patient care",
-                    "medical staff healthcare team smiling",
-                    "caregiver and doctor teamwork"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "退院後の暮らしの不安と切れ目のない支援",
-                "narration_template": "退院した後の暮らしに不安はありませんか？医療と介護が連携し、日々の生活を途切れなく支えます。{cta}",
-                "bg_query": "caregiver helping elderly person home",
-                "bg_queries": [
-                    "caregiver helping elderly person home",
-                    "nurse supporting senior patient room",
-                    "healthcare provider visiting elderly"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "専門職チームによる安心の生活防衛",
-                "narration_template": "体の治療から毎日の生活サポートまで。医療と介護の専門職がチームとなり、あなたらしい暮らしを守ります。{cta}",
-                "bg_query": "medical staff healthcare team smiling",
-                "bg_queries": [
-                    "medical staff healthcare team smiling",
-                    "nurse and physical therapist clinic",
-                    "interprofessional care team hospital"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_1_3",
-        "category": "理念",
-        "title": "自分の足で歩き続けるために #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "生涯自分の足で歩くための早期予防と運動",
-                "narration_template": "いくつになっても自分の足で歩きたい。その願いを支えるため、日々の予防と運動をサポートしています。{cta}",
-                "bg_query": "senior walking outside happily",
-                "bg_queries": [
-                    "senior walking outside happily",
-                    "elderly couple walking park sunlight",
-                    "senior feet walking grass healthy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "歩行スピードの低下への気づきと足腰づくり",
-                "narration_template": "最近、歩くスピードが遅くなったと感じていませんか？日々の無理のない運動で、歩き続けられる足腰をつくります。{cta}",
-                "bg_query": "elderly walking exercise park",
-                "bg_queries": [
-                    "elderly walking exercise park",
-                    "senior walking path nature",
-                    "elderly fitness walking outdoors"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "行きたい場所へ自由に出かけられる喜びの維持",
-                "narration_template": "行きたい場所へ自分で行ける喜びをずっと。早期の予防と丁寧なリハビリで、確かな一歩を支え続けます。{cta}",
-                "bg_query": "senior feet walking grass healthy",
-                "bg_queries": [
-                    "senior feet walking grass healthy",
-                    "active senior walking trail",
-                    "elderly walking city morning"
-                ]
-            }
-        ]
-    },
-
-    # =========================================================================
-    # カテゴリー2: 外来リハビリ (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_2_1",
-        "category": "外来リハ",
-        "title": "痛む場所だけを見ないリハビリ #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "膝の痛みの原因が膝以外にあるという逆張り視点",
-                "narration_template": "膝の痛み、実は膝以外に原因があるかも？西田医院では体全体のバランスを丁寧に評価します。{cta}",
-                "bg_query": "physical therapy rehabilitation exercise",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "朝起きて、まず伸びをしていますか #Shorts",
+                "narration_template": "猫は起きたらまず体を伸ばします。私たちも朝、ゆっくり伸びをするだけで、固まった体がほぐれやすくなります。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "physical therapy rehabilitation exercise",
-                    "physiotherapist examining knee joint",
-                    "physical therapist posture balance test"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "痛む局所ばかり気にして全体を見落とす誤解の解消",
-                "narration_template": "膝が痛いとき、膝ばかり気にしていませんか？骨盤や足首の歪みまで見極め、根本的な動きを整えます。{cta}",
-                "bg_query": "physiotherapist examining knee joint",
-                "bg_queries": [
-                    "physiotherapist examining knee joint",
-                    "doctor examining patient joint pain",
-                    "physical therapist checking leg alignment"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "湿布では治まらない違和感への全身評価アプローチ",
-                "narration_template": "湿布を貼っても戻る関節の違和感に。体全体のバランスを細かくチェックし、痛みの根本にアプローチします。{cta}",
-                "bg_query": "physical therapist posture balance test",
-                "bg_queries": [
-                    "physical therapist posture balance test",
-                    "physiotherapy posture assessment clinic",
-                    "rehabilitation therapist checking patient balance"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_2_2",
-        "category": "外来リハ",
-        "title": "姿勢と歩き方の見直し #Shorts",
+        "theme_id": "puppy_kitten_02",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "階段で息切れするようになったら #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "歩き方のクセが関節負担を生んでいる気づき",
-                "narration_template": "歩き方のクセ、放っておいていませんか？理学療法士と一緒に、無理のない体の動かし方を練習します。{cta}",
-                "bg_query": "physiotherapy walking posture balance",
-                "bg_queries": [
-                    "physiotherapy walking posture balance",
-                    "physical therapist correcting gait posture",
-                    "senior walking test clinic physiotherapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "無意識の歩行習慣が関節痛を引き起こすメカニズム",
-                "narration_template": "無意識の歩き方のクセが、膝や腰の負担に。理学療法士が姿勢を整え、スムーズな歩き方をサポートします。{cta}",
-                "bg_query": "physical therapist correcting gait posture",
-                "bg_queries": [
-                    "physical therapist correcting gait posture",
-                    "gait analysis physical therapy room",
-                    "patient walking rehabilitation parallel bars"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "靴の減り方の偏りから見直す関節保護の歩行",
-                "narration_template": "靴の減り方に左右差はありませんか？歩く姿勢をプロが見直すことで、関節への負担をやわらげます。{cta}",
-                "bg_query": "senior walking test clinic physiotherapy",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "階段で息切れするようになったら #Shorts",
+                "narration_template": "犬は階段も元気に駆け上がります。最近息切れが増えたら、体力のサインかもしれません。無理のない運動から始めましょう。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "senior walking test clinic physiotherapy",
-                    "elderly person walking gait clinic",
-                    "physiotherapist watching patient walk"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_2_3",
-        "category": "外来リハ",
-        "title": "筋力だけではない体の使い方 #Shorts",
+        "theme_id": "puppy_kitten_03",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "退院後の体力づくり、何から始める #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "リハビリ＝単なる筋トレという誤解の解消",
-                "narration_template": "リハビリは筋トレだけではありません。体が本来持っている、しなやかな動きを取り戻しましょう。{cta}",
-                "bg_query": "physiotherapist assisting patient exercise",
-                "bg_queries": [
-                    "physiotherapist assisting patient exercise",
-                    "patient stretching rehabilitation physical therapy",
-                    "physiotherapy gentle movement therapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "筋肉を鍛えても取れない動かしにくさの原因",
-                "narration_template": "筋肉を鍛えても動きにくさが残っていませんか？関節が滑らかに連動する、無理のない体の使い方を身につけます。{cta}",
-                "bg_query": "patient stretching rehabilitation physical therapy",
-                "bg_queries": [
-                    "patient stretching rehabilitation physical therapy",
-                    "gentle joint mobility exercise clinic",
-                    "physical therapy flexibility movement"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "力任せではない省エネで楽な動作の再学習",
-                "narration_template": "力任せではない、楽な動き方を覚えること。体の連動性を引き出し、毎日の動作を快適に整えます。{cta}",
-                "bg_query": "physiotherapy gentle movement therapy",
-                "bg_queries": [
-                    "physiotherapy gentle movement therapy",
-                    "rehabilitation coordination movement practice",
-                    "smooth body movement exercise physical therapy"
-                ]
-            }
-        ]
-    },
-
-    # =========================================================================
-    # カテゴリー3: 通所リハビリ (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_3_1",
-        "category": "通所リハ",
-        "title": "退院後の体力づくり #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "退院後の生活や体力低下への不安への問いかけ",
-                "narration_template": "退院したあとの体力、不安はありませんか？専門スタッフが一人ひとりの回復をサポートします。{cta}",
-                "bg_query": "rehabilitation senior walking clinic",
-                "bg_queries": [
-                    "rehabilitation senior walking clinic",
-                    "elderly rehab exercise parallel bars",
-                    "physiotherapist guiding senior patient gym"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "入院で落ちた体力を段階的に回復するステップ",
-                "narration_template": "入院生活で落ちてしまった体力を取り戻すために。無理のない段階的なリハビリで、安心の日常へつなげます。{cta}",
-                "bg_query": "elderly rehab exercise parallel bars",
-                "bg_queries": [
-                    "elderly rehab exercise parallel bars",
-                    "senior walking rehab parallel bar training",
-                    "elderly recovery rehabilitation clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "理学療法士常駐デイケアによる着実な回復",
-                "narration_template": "退院後も自分らしく動ける体づくりを。理学療法士が常駐するデイケアで、着実な体力回復を応援します。{cta}",
-                "bg_query": "physiotherapist guiding senior patient gym",
-                "bg_queries": [
-                    "physiotherapist guiding senior patient gym",
-                    "senior rehabilitation fitness clinic",
-                    "physical therapist instructing senior exercise"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_3_2",
-        "category": "通所リハ",
-        "title": "専門職とつくる運動習慣 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "一人では続かない運動を個別プログラムで楽しく継続",
-                "narration_template": "運動が続かないとお悩みの方へ。あなたに合わせた個別プログラムで無理なく楽しく継続できます。{cta}",
-                "bg_query": "elderly stretching exercise health",
-                "bg_queries": [
-                    "elderly stretching exercise health",
-                    "senior group exercise physical therapy",
-                    "elderly stretching trainer clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "自主トレが三日坊主になりやすい悩みへのアプローチ",
-                "narration_template": "家での運動、ついつい後回しになっていませんか？専門職のサポートで、楽しく続けられる運動習慣を始めましょう。{cta}",
-                "bg_query": "senior group exercise physical therapy",
-                "bg_queries": [
-                    "senior group exercise physical therapy",
-                    "group stretching session elderly",
-                    "senior fitness class healthcare clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "プロの個別指導による安心安全な体力向上",
-                "narration_template": "一人では不安な運動も、プロと一緒なら安心。あなたのペースに合わせた指導で、動ける体を育みます。{cta}",
-                "bg_query": "elderly stretching trainer clinic",
-                "bg_queries": [
-                    "elderly stretching trainer clinic",
-                    "trainer helping senior stretch clinic",
-                    "personalized exercise rehabilitation senior"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_3_3",
-        "category": "通所リハ",
-        "title": "家での動きを楽にするリハビリ #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "階段や立ち上がりなど日常動作に直結するリハビリ",
-                "narration_template": "階段の上り下り、つらくなっていませんか？日々の暮らしの動作がもっと楽になるリハビリを行っています。{cta}",
-                "bg_query": "senior walking stairs rehabilitation",
-                "bg_queries": [
-                    "senior walking stairs rehabilitation",
-                    "elderly person standing up chair exercise",
-                    "rehabilitation clinic indoor mobility test"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "椅子からの立ち上がりや段差移動の実践練習",
-                "narration_template": "椅子からの立ち上がりや段差の移動。毎日の暮らしの中でつまずきやすい動きを、実践的に練習します。{cta}",
-                "bg_query": "elderly person standing up chair exercise",
-                "bg_queries": [
-                    "elderly person standing up chair exercise",
-                    "senior chair stand test rehabilitation",
-                    "functional mobility training senior clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "自宅環境を想定した生活直結型リハビリテーション",
-                "narration_template": "ご自宅で安心して暮らし続けるために。実際の生活環境を想定したリハビリで、日常の動きをスムーズに整えます。{cta}",
-                "bg_query": "rehabilitation clinic indoor mobility test",
-                "bg_queries": [
-                    "rehabilitation clinic indoor mobility test",
-                    "home environment mobility training rehab",
-                    "practical physical therapy daily activities"
-                ]
-            }
-        ]
-    },
-
-    # =========================================================================
-    # カテゴリー4: 通所介護 (デイサービス) (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_4_1",
-        "category": "通所介護",
-        "title": "日々の生活を元気にするデイサービス #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "外出とおしゃべりがもたらす毎日の活力",
-                "narration_template": "最近、外に出て誰かと笑い合っていますか？体を動かし仲間と過ごす時間が毎日の元気を支えます。{cta}",
-                "bg_query": "elderly people smiling social care",
-                "bg_queries": [
-                    "elderly people smiling social care",
-                    "senior group smiling talking daycare",
-                    "elderly activity center laughing"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "閉じこもりがちな日常を明るい交流で変える",
-                "narration_template": "一日中家にいると気分も沈みがちに。温かい仲間とおしゃべりや体操を楽しみ、心弾む毎日をつくりましょう。{cta}",
-                "bg_query": "senior group smiling talking daycare",
-                "bg_queries": [
-                    "senior group smiling talking daycare",
-                    "elderly friends chatting cafe daycare",
-                    "cheerful senior daycare recreation"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "通うのが楽しみになるコミュニティと健康づくり",
-                "narration_template": "通うのが楽しみになる場所をめざして。無理のない運動と笑顔あふれる交流が、元気の秘訣です。{cta}",
-                "bg_query": "elderly activity center laughing",
-                "bg_queries": [
-                    "elderly activity center laughing",
-                    "senior recreation activity daycare",
-                    "happy elderly people community clinic"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_4_2",
-        "category": "通所介護",
-        "title": "体を動かす楽しさを取り戻す #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "運動が苦手な方でも安心の個別ペース体操",
-                "narration_template": "運動に自信がなくても大丈夫。一人ひとりのペースに合わせて、無理のない体操をサポートしています。{cta}",
-                "bg_query": "senior group exercise fun",
-                "bg_queries": [
-                    "senior group exercise fun",
-                    "elderly chair exercise stretching",
-                    "senior people gentle stretching smiling"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "体が硬い・ついていけない不安への座ったまま体操",
-                "narration_template": "体が硬くて体操についていけるか不安ですか？座ったままできる簡単な運動で、気持ちよく体をほぐします。{cta}",
-                "bg_query": "elderly chair exercise stretching",
-                "bg_queries": [
-                    "elderly chair exercise stretching",
-                    "seated gentle stretching senior daycare",
-                    "chair yoga elderly stretching exercise"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "動かす心地よさをスタッフの声かけで取り戻す",
-                "narration_template": "体を動かす心地よさをもう一度。スタッフの温かい声かけと一緒に、笑顔でできる体操を始めましょう。{cta}",
-                "bg_query": "senior people gentle stretching smiling",
-                "bg_queries": [
-                    "senior people gentle stretching smiling",
-                    "caregiver encouraging senior stretching",
-                    "pleasant gentle exercise senior center"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_4_3",
-        "category": "通所介護",
-        "title": "無理のない運動と笑顔の時間 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "会話と笑顔そのものが心身の前向きな活力になる",
-                "narration_template": "誰かと話すだけで心も体も前向きに。温かいスタッフと過ごす時間が、毎日の笑顔をつくります。{cta}",
-                "bg_query": "senior people talking laughing cafe",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "退院後の体力づくり、何から始める #Shorts",
+                "narration_template": "退院したあと、体力が戻らないと不安ですよね。西田医院の通所リハビリでは、専門職と一緒に少しずつ体力を取り戻します。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "senior people talking laughing cafe",
-                    "caregiver chatting with senior smiling",
-                    "senior daycare social interaction"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "会話の減少と孤立を防ぐ安心の居場所",
-                "narration_template": "人と話す機会が減ったと感じていませんか？笑顔が交わい温かい会話が生まれる、安心の居場所があります。{cta}",
-                "bg_query": "caregiver chatting with senior smiling",
-                "bg_queries": [
-                    "caregiver chatting with senior smiling",
-                    "kind nurse listening senior talking",
-                    "warm conversation senior daycare"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "心を通わせるケアが育む日々の安心と幸福感",
-                "narration_template": "心を通わせる時間が、何よりの元気の源。一人ひとりに寄り添い、安心と楽しさに満ちた時間を届けます。{cta}",
-                "bg_query": "senior daycare social interaction",
-                "bg_queries": [
-                    "senior daycare social interaction",
-                    "senior community center happy atmosphere",
-                    "friendly caregiver and senior resident"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
     },
-
-    # =========================================================================
-    # カテゴリー5: ISR (組織間リリース) (全3本)
-    # =========================================================================
     {
-        "theme_id": "theme_5_1",
-        "category": "ISR",
-        "title": "筋肉の滑りをよくする手技 #Shorts",
+        "theme_id": "puppy_kitten_04",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "膝が痛くて買い物がおっくうな日 #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "頑固なコリや引っかかりに対する組織間リリース手技",
-                "narration_template": "頑固なコリや動かしにくさに。筋肉の滑りを整える手技療法、アイエスアールでスムーズな動きへ。{cta}",
-                "bg_query": "physical therapist manual therapy massage",
-                "bg_queries": [
-                    "physical therapist manual therapy massage",
-                    "physiotherapist manual joint release",
-                    "physical therapy shoulder manual treatment"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "筋肉のつっぱり感と組織癒着のメカニズム",
-                "narration_template": "筋肉が突っ張るような違和感はありませんか？癒着した組織同士の滑りをやさしくゆるめ、可動域を広げます。{cta}",
-                "bg_query": "physiotherapist manual joint release",
-                "bg_queries": [
-                    "physiotherapist manual joint release",
-                    "physical therapist fascia release technique",
-                    "manual physical therapy soft tissue clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "徒手アプローチによる関節本来のしなやかさ回復",
-                "narration_template": "引っかかりのない滑らかな関節の動きを。丁寧な徒手アプローチで、組織本来のしなやかさを取り戻します。{cta}",
-                "bg_query": "physical therapy shoulder manual treatment",
-                "bg_queries": [
-                    "physical therapy shoulder manual treatment",
-                    "gentle manual joint mobilization",
-                    "specialist therapist joint treatment"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_5_2",
-        "category": "ISR",
-        "title": "動かしにくさの根本原因 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "揉んでも戻る重だるさの根本原因は組織の滑走性不足",
-                "narration_template": "揉んでもすぐに戻る重だるさ。組織同士が滑り合うよう丁寧な手技で動きの根本を整えます。{cta}",
-                "bg_query": "doctor examining patient joint pain",
-                "bg_queries": [
-                    "doctor examining patient joint pain",
-                    "physiotherapist palpation spine back",
-                    "physical therapy neck massage examination"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "マッサージ直後しか効果が続かない悩みへの答え",
-                "narration_template": "マッサージを受けてもすぐコリが戻りませんか？筋肉の滑走性を引き出すことで、動きやすさが長持ちします。{cta}",
-                "bg_query": "physiotherapist palpation spine back",
-                "bg_queries": [
-                    "physiotherapist palpation spine back",
-                    "physical therapist evaluating back muscles",
-                    "back pain examination physiotherapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "組織の癒着が重だるさを生む意外な事実と専門手技",
-                "narration_template": "重だるさの原因は組織の癒着にあることも。滑りを整える専門手技で、軽やかな体の感覚へ導きます。{cta}",
-                "bg_query": "physical therapy neck massage examination",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "膝が痛くて買い物がおっくうな日 #Shorts",
+                "narration_template": "猫は軽やかに跳びますが、膝の痛みは日常を重くします。痛む場所だけでなく、歩き方や筋力まで見直すリハビリがあります。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "physical therapy neck massage examination",
-                    "neck pain manual therapy physical therapist",
-                    "gentle myofascial release therapist"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_5_3",
-        "category": "ISR",
-        "title": "関節の引っかかりを整える #Shorts",
+        "theme_id": "puppy_kitten_05",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "腰をかばって歩いていませんか #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "腕を上げる瞬間の違和感と滑走性の改善",
-                "narration_template": "腕を上げるときの引っかかり感に。組織の滑りを整えて、無理のないスムーズな動きを目指します。{cta}",
-                "bg_query": "physiotherapist stretching patient shoulder",
-                "bg_queries": [
-                    "physiotherapist stretching patient shoulder",
-                    "doctor examining senior shoulder mobility",
-                    "physical therapist stretching arms therapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "肩を回したときの途中の引っかかりと組織解放",
-                "narration_template": "肩を回すと途中で引っかかる感じはありませんか？関節周囲の組織を解放し、自然な腕の上り下りを整えます。{cta}",
-                "bg_query": "doctor examining senior shoulder mobility",
-                "bg_queries": [
-                    "doctor examining senior shoulder mobility",
-                    "shoulder range of motion test clinic",
-                    "senior patient shoulder examination"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_EMPATHY",
-                "hook_type": "EMPATHY",
-                "structure_type": "PROBLEM → SOLUTION → CTA",
-                "angle": "着替え動作時の違和感と摩擦低減アプローチ",
-                "narration_template": "服を着替えるときの肩の違和感に。組織間の摩擦を減らす手技で、スムーズな動かしやすさを取り戻します。{cta}",
-                "bg_query": "physical therapist stretching arms therapy",
-                "bg_queries": [
-                    "physical therapist stretching arms therapy",
-                    "shoulder rehabilitation manual exercise",
-                    "arm mobility therapy physical clinic"
-                ]
-            }
-        ]
-    },
-
-    # =========================================================================
-    # カテゴリー6: レッドコード (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_6_1",
-        "category": "レッドコード",
-        "title": "痛くない転ばない赤いロープ運動 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "両手でロープを握るから転ぶ心配ゼロの安心健康運動",
-                "narration_template": "痛くない、転ばない、無理がない。両手で赤いロープを握って体を預けるから、膝や腰に負担なく運動できます。{cta}",
-                "bg_query": "sling suspension therapy rehabilitation exercise",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "腰をかばって歩いていませんか #Shorts",
+                "narration_template": "腰をかばう歩き方は、別の場所にも負担をかけます。姿勢と体の使い方を見直すことが、腰痛と向き合う第一歩です。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "sling suspension therapy rehabilitation exercise",
-                    "redcord sling therapy patient exercise",
-                    "suspension sling training physiotherapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "膝や腰の痛みで運動を諦めていた方への安心免荷運動",
-                "narration_template": "膝や腰が痛くて運動を諦めていませんか？赤いロープが体重を支えてくれるため、痛みなく安全に体を動かせます。{cta}",
-                "bg_query": "redcord sling therapy patient exercise",
-                "bg_queries": [
-                    "redcord sling therapy patient exercise",
-                    "sling therapy gentle patient movement",
-                    "suspension therapy safe senior training"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "両手で体を預けて関節負担を減らすノルウェー発祥機器",
-                "narration_template": "ノルウェー生まれのレッドコード。頑丈なロープを両手で握るだけで、関節への負担を最小限に運動できます。{cta}",
-                "bg_query": "suspension sling training physiotherapy",
-                "bg_queries": [
-                    "suspension sling training physiotherapy",
-                    "core training sling suspension clinic",
-                    "rehabilitation suspension ropes therapy"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_6_2",
-        "category": "レッドコード",
-        "title": "握るだけで体幹を鍛える新習慣 #Shorts",
+        "theme_id": "puppy_kitten_06",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "子どもの発熱、夜中に不安なとき #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "もたれかかるだけで肩甲骨ほぐしから安全スクワットまで",
-                "narration_template": "赤いロープを握ってもたれかかるだけ。肩甲骨のストレッチから膝を痛めないスクワットまで、安全に行えます。{cta}",
-                "bg_query": "core balance rehabilitation training",
-                "bg_queries": [
-                    "core balance rehabilitation training",
-                    "balance exercise physical therapy senior",
-                    "rehabilitation sling training indoor"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "ハードな運動が不安な方でも自然に働く体幹バランス",
-                "narration_template": "体幹を鍛えたいけれどハードな運動は不安？ロープに体重を預けて少し傾くだけで、深層部の筋肉が自然と働きます。{cta}",
-                "bg_query": "balance exercise physical therapy senior",
-                "bg_queries": [
-                    "balance exercise physical therapy senior",
-                    "senior balance training physical therapist",
-                    "stability balance exercise clinic senior"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "体重をロープに預けて深層筋肉にピンポイントで効く",
-                "narration_template": "ピンポイントで効くのに体に優しい。体重をロープに預けることで、普段使えないインナーマッスルを刺激します。{cta}",
-                "bg_query": "rehabilitation sling training indoor",
-                "bg_queries": [
-                    "rehabilitation sling training indoor",
-                    "safe core strengthening therapy",
-                    "indoor gait and balance rehab"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_6_3",
-        "category": "レッドコード",
-        "title": "ふらつき予防にノルウェー発の運動 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "足腰の衰えや転倒の不安を解消する基本のロープ運動",
-                "narration_template": "足腰の衰えや転倒が不安な方へ。天井から吊るされた頑丈なロープを両手で掴むため、ふらつかず安心して動けます。{cta}",
-                "bg_query": "stretching ropes relaxation exercise",
-                "bg_queries": [
-                    "stretching ropes relaxation exercise",
-                    "sling exercise relaxation physiotherapy",
-                    "suspension therapy physical therapy clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "体が硬く運動が苦手でも自分の力に合わせられる健康法",
-                "narration_template": "体が硬い、運動が苦手と諦めていませんか？レッドコードなら、ご自身の体力に合わせた無理のない運動が可能です。{cta}",
-                "bg_query": "sling exercise relaxation physiotherapy",
-                "bg_queries": [
-                    "sling exercise relaxation physiotherapy",
-                    "patient relaxing in suspension sling",
-                    "gentle decompression stretching physical therapy"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "赤いロープに身を預ける心地よさと体幹安定リセット",
-                "narration_template": "赤いロープに体を預ける心地よさ。余分な力を抜きながら、ぶれない安定した立ち姿勢を自然に取り戻します。{cta}",
-                "bg_query": "suspension therapy physical therapy clinic",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "子どもの発熱、夜中に不安なとき #Shorts",
+                "narration_template": "子どもが熱を出すと、夜中でも心配になりますよね。西田医院は小児科もあります。気になる症状は、まずご相談ください。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "suspension therapy physical therapy clinic",
-                    "floating sensation physical therapy sling",
-                    "relaxation mobility training clinic"
-                ]
-            }
-        ]
-    },
-
-    # =========================================================================
-    # カテゴリー7: 小規模多機能型居宅介護 (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_7_1",
-        "category": "小規模多機能",
-        "title": "通い泊まり訪問をひとつの窓口で #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "通い・泊まり・訪問を顔なじみスタッフが一体提供する安心",
-                "narration_template": "通い、泊まり、訪問の3つを同じ施設で。いつも顔なじみのスタッフが対応するから、環境が変わるストレスもありません。{cta}",
-                "bg_query": "home caregiver assisting senior smiling",
-                "bg_queries": [
-                    "home caregiver assisting senior smiling",
-                    "nurse holding senior hands caring",
-                    "caregiver visiting senior home"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "サービスごとに人が変わる認知症シニアの混乱を防ぐ",
-                "narration_template": "介護サービスごとに人が変わって混乱していませんか？小規模多機能なら、いつものスタッフが寄り添い安心を支えます。{cta}",
-                "bg_query": "nurse holding senior hands caring",
-                "bg_queries": [
-                    "nurse holding senior hands caring",
-                    "comforting nurse and senior patient",
-                    "elderly care trust relationship"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "基本料金が月額定額制で費用が見通しやすい安心の仕組み",
-                "narration_template": "基本料金は月額定額制。利用回数が増えても介護費用の見通しが立ちやすく、ケアマネジャーとも常に連携できます。{cta}",
-                "bg_query": "caregiver visiting senior home",
-                "bg_queries": [
-                    "caregiver visiting senior home",
-                    "home healthcare visit elderly patient",
-                    "community home nursing care"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_7_2",
-        "category": "小規模多機能",
-        "title": "急な宿泊にも柔軟に応える在宅介護 #Shorts",
+        "theme_id": "puppy_kitten_07",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "何科に行くか迷ったら #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "家族の急な用事や体調変化に合わせて柔軟にサービス切替",
-                "narration_template": "急な仕事や家族の体調不良でも大丈夫。通いの日でも訪問や泊まりへ柔軟に切り替え、在宅介護の負担を大きく減らします。{cta}",
-                "bg_query": "elderly couple happy at home",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "何科に行くか迷ったら #Shorts",
+                "narration_template": "どこが悪いのか分からない、そんなときこそ、まず相談できる場所を。内科・小児科・整形外科のある西田医院へどうぞ。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "elderly couple happy at home",
-                    "senior sitting living room tea peaceful",
-                    "senior woman smiling comfortable home"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "在宅介護の限界を感じた時に頼れる臨機応変なサポート",
-                "narration_template": "在宅介護に限界を感じていませんか？「少し様子を見てほしい」「急に泊まりたい」という突発的なご要望にもすぐ対応します。{cta}",
-                "bg_query": "senior sitting living room tea peaceful",
-                "bg_queries": [
-                    "senior sitting living room tea peaceful",
-                    "elderly person relaxing home living room",
-                    "peaceful home living senior"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "住み慣れた自宅でずっと暮らし続けられる継続支援体制",
-                "narration_template": "住み慣れた自宅でずっと暮らしたい。ご本人の希望とご家族の生活を、24時間365日柔軟なサポートで支え続けます。{cta}",
-                "bg_query": "senior woman smiling comfortable home",
-                "bg_queries": [
-                    "senior woman smiling comfortable home",
-                    "warm home care elderly support",
-                    "happy senior living independently"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_7_3",
-        "category": "小規模多機能",
-        "title": "クリニック母体だから医療処置も安心 #Shorts",
+        "theme_id": "puppy_kitten_08",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "血圧の薬、つい飲み忘れてしまう #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "クリニック直結だから医療処置が必要な方も在宅生活継続",
-                "narration_template": "医療機関が運営母体だから安心。インスリンや胃ろうなどの医療処置が必要な方でも、住み慣れた自宅での生活を継続できます。{cta}",
-                "bg_query": "nurse caring for elderly comforting",
-                "bg_queries": [
-                    "nurse caring for elderly comforting",
-                    "elderly person with nurse laughing",
-                    "senior care home comfortable environment"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "日頃の体調変化の早期発見と母体クリニックへの迅速連携",
-                "narration_template": "体調が急に変わったらと不安ではありませんか？日頃のわずかな変化を察知し、母体クリニックへ迅速に連携・受診できます。{cta}",
-                "bg_query": "elderly person with nurse laughing",
-                "bg_queries": [
-                    "elderly person with nurse laughing",
-                    "caring nurse laughing with senior resident",
-                    "trusting relationship nurse and elderly"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "退院直後から通い泊まり訪問を組み合わせて多職種で連携",
-                "narration_template": "病院の退院直後からスムーズに在宅へ。医師や看護師、ケアマネジャーが一体となり、チームで安心の生活を支えます。{cta}",
-                "bg_query": "senior care home comfortable environment",
-                "bg_queries": [
-                    "senior care home comfortable environment",
-                    "comfortable nursing home atmosphere",
-                    "gentle caregiver supporting elderly person"
-                ]
-            }
-        ]
-    }
-,
-    # =========================================================================
-    # カテゴリー8: 外来診療 (全3本)
-    # =========================================================================
-    {
-        "theme_id": "theme_8_1",
-        "category": "外来診療",
-        "title": "何科に行くか迷ったらまず当院へ #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "専門内科に絞らないからこそ身体のことを何でも相談できる",
-                "narration_template": "何科に行けばいいか迷っていませんか？特定の専門に絞らないからこそ、身体のお悩みを何でも相談できる場所があります。{cta}",
-                "bg_query": "doctor consulting patient clinic",
-                "bg_queries": [
-                    "doctor consulting patient clinic",
-                    "friendly doctor talking with senior patient",
-                    "healthcare clinic reception consultation"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "病院に行くべきか迷う初期症状も気軽に相談できる窓口",
-                "narration_template": "「こんなことで病院に行っていいのかな」と悩んでいませんか？些細な体調不良も、地域のホームドクターへまずご相談ください。{cta}",
-                "bg_query": "friendly doctor talking with senior patient",
-                "bg_queries": [
-                    "friendly doctor talking with senior patient",
-                    "caring doctor listening elderly patient",
-                    "clinic medical consultation senior"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "まず受け止め必要な専門医療機関や高次病院へ適切につなぐ",
-                "narration_template": "まずは気軽に相談できる場所へ。当院で幅広く診療しながら、より専門的な治療が必要な際も高次病院へ適切におつなぎします。{cta}",
-                "bg_query": "healthcare clinic reception consultation",
-                "bg_queries": [
-                    "healthcare clinic reception consultation",
-                    "patient talking with healthcare professional",
-                    "modern hospital clinic reception"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "theme_8_2",
-        "category": "外来診療",
-        "title": "負担の少ないエコーや各種迅速検査 #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_SCENE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
-                "structure_type": "SCENE → INSIGHT → CTA",
-                "angle": "身体に優しいエコー検査で心臓や血管など各部位を詳しく確認",
-                "narration_template": "身体への負担が少ないエコー検査。心臓や血管、腹部など、気になる症状に合わせて苦痛なく詳しい状態を確認できます。{cta}",
-                "bg_query": "ultrasound medical examination clinic",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "血圧の薬、つい飲み忘れてしまう #Shorts",
+                "narration_template": "猫は決まった時間にごはんをねだります。お薬も時間を決めて習慣に。飲み忘れが続くときは、主治医に相談してみてください。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "ultrasound medical examination clinic",
-                    "medical ultrasound scan examination",
-                    "doctor performing diagnostic test"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_QUESTION",
-                "hook_type": "QUESTION",
-                "structure_type": "QUESTION → REASON → CTA",
-                "angle": "血糖値や血圧が心配な方のための当日結果と早期生活習慣病対策",
-                "narration_template": "血糖値や血圧の数値が気になっていませんか？当日に結果がわかる血液検査や各種健診で、病気の早期発見をサポートします。{cta}",
-                "bg_query": "medical checkup health consultation doctor",
-                "bg_queries": [
-                    "medical checkup health consultation doctor",
-                    "blood pressure test senior clinic",
-                    "health checkup lifestyle disease clinic"
-                ]
-            },
-            {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "病気になってから治すのではなく健診や予防接種で健康を守る",
-                "narration_template": "病気になってから治すのではなく、未然に防ぐ。特定健診や各種予防接種で、地域の皆さまの長く元気な暮らしを守ります。{cta}",
-                "bg_query": "senior patient health examination",
-                "bg_queries": [
-                    "senior patient health examination",
-                    "preventive medicine checkup senior",
-                    "healthy elderly patient medical checkup"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
     },
     {
-        "theme_id": "theme_8_3",
-        "category": "外来診療",
-        "title": "専門医連携と介護まで支える医療 #Shorts",
+        "theme_id": "puppy_kitten_09",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "ふらつきが増えたら転倒予防を #Shorts",
         "variations": [
             {
-                "pattern_id": "PATTERN_SURPRISE",
-                "hook_type": "SURPRISE",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "金曜専門医による関節ハイドロリリースなど専門治療に対応",
-                "narration_template": "長引く関節の痛みにお悩みの方へ。大学病院の専門医による関節のハイドロリリースなど、専門的な治療にも対応しています。{cta}",
-                "bg_query": "doctor and specialist healthcare team",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "ふらつきが増えたら転倒予防を #Shorts",
+                "narration_template": "犬は元気に走り回りますが、私たちは転ぶと大けがにつながります。足腰の筋力とバランスを、日々の運動で守りましょう。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "doctor and specialist healthcare team",
-                    "orthopedic doctor consultation clinic",
-                    "joint pain medical consultation specialist"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_10",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "歩く速度が遅くなった気がしたら #Shorts",
+        "variations": [
             {
-                "pattern_id": "PATTERN_BENEFIT",
-                "hook_type": "BENEFIT",
-                "structure_type": "BENEFIT → METHOD → CTA",
-                "angle": "医療だけでなくリハビリから介護サービスまで法人全体で支援",
-                "narration_template": "医療だけでなく介護までトータルサポート。外来リハビリや通所サービスと連携し、退院後の生活や在宅生活を支えます。{cta}",
-                "bg_query": "physical therapy and healthcare clinic consultation",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "歩く速度が遅くなった気がしたら #Shorts",
+                "narration_template": "横断歩道を渡りきるのが大変になっていませんか。歩く速さは体力の目安です。無理のない運動で、歩き続けられる足腰を。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "physical therapy and healthcare clinic consultation",
-                    "comprehensive healthcare and nursing care clinic",
-                    "rehabilitation team clinic consultation"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
-            },
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_11",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "産前産後の腰の痛み、我慢していませんか #Shorts",
+        "variations": [
             {
-                "pattern_id": "PATTERN_COMMON_MISTAKE",
-                "hook_type": "COMMON_MISTAKE",
-                "structure_type": "COMMON_MISTAKE → CORRECTION → CTA",
-                "angle": "土曜の専門外来と地域高次病院との連携による安心の医療体制",
-                "narration_template": "土曜日の専門外来や地域病院との連携体制。普段の診察から高度な専門医療まで、安心のネットワークでお応えします。{cta}",
-                "bg_query": "caring doctor patient rehabilitation",
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "産前産後の腰の痛み、我慢していませんか #Shorts",
+                "narration_template": "赤ちゃんのお世話で腰がつらい時期ですよね。西田医院の外来リハビリは、産前産後の体の不調にも対応しています。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "caring doctor patient rehabilitation",
-                    "medical network doctor referral clinic",
-                    "trusted local healthcare doctor"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_12",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "交通事故のあとの首の痛み #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "交通事故のあとの首の痛み #Shorts",
+                "narration_template": "事故のあと、首や肩の痛みが残ることがあります。自賠責保険でのリハビリも可能です。早めにご相談ください。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_13",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "肩が上がらなくなってきたら #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "肩が上がらなくなってきたら #Shorts",
+                "narration_template": "洗濯物を干すのがつらい、そんな肩の悩みはありませんか。関節の動きと筋肉の使い方を整えるリハビリで、日常を取り戻しましょう。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_14",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "家での運動、なかなか続かない #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "家での運動、なかなか続かない #Shorts",
+                "narration_template": "一人だと運動は続きにくいものです。通所リハビリなら、専門職と仲間と一緒に、楽しみながら運動習慣がつくれます。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_15",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "デイサービスって、何をするところ #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "デイサービスって、何をするところ #Shorts",
+                "narration_template": "通所介護は、体を動かして、笑って、元気をもらう場所です。日々の生活を元気にする時間を、湧水館で過ごしませんか。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_16",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "家族の介護、休む時間が取れない #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "家族の介護、休む時間が取れない #Shorts",
+                "narration_template": "介護する家族にも、休む時間が必要です。小規模多機能なら、通い・泊まり・訪問をひとつの窓口で柔軟に使えます。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_17",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "退院後、家での生活が心配なとき #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "退院後、家での生活が心配なとき #Shorts",
+                "narration_template": "退院したあとの暮らし、誰に相談すればいいか迷いますよね。居宅介護支援の専門職が、介護の計画づくりをお手伝いします。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_18",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "土曜の午後も診療が始まります #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "土曜の午後も診療が始まります #Shorts",
+                "narration_template": "お知らせです。2027年1月9日から、西田医院は土曜の午後も診療します。平日は忙しい方も、どうぞご利用ください。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_19",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "寒い朝、布団から出るのがつらい #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "寒い朝、布団から出るのがつらい #Shorts",
+                "narration_template": "寒い朝は体が固まっています。起き上がる前に、手足をゆっくり動かしてから。急に起き上がるより、体にやさしい習慣です。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_20",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "猫背になっていませんか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "猫背になっていませんか #Shorts",
+                "narration_template": "猫の背中はしなやかです。丸まった姿勢は、肩こりや腰痛のもと。姿勢と歩き方の見直しを、リハビリでお手伝いします。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_21",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "ペットボトルのふたが開けにくい #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "ペットボトルのふたが開けにくい #Shorts",
+                "narration_template": "握る力が弱くなると、日常の小さなことが大変になります。握る運動は、全身の筋力を保つ第一歩にもなります。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_22",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "もの忘れが増えた気がしたら #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "もの忘れが増えた気がしたら #Shorts",
+                "narration_template": "年齢のせいと片付けず、体を動かしながら頭も使う習慣を。湧水館リハビットセンターでは、脳トレと運動を組み合わせています。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_23",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "冬の乾燥、咳が長引くとき #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "冬の乾燥、咳が長引くとき #Shorts",
+                "narration_template": "乾燥する季節は、のどや咳の不調が増えます。長引く咳は、我慢せずに受診を。内科でしっかり診察します。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_24",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "手洗いは、猫の毛づくろいのように #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "手洗いは、猫の毛づくろいのように #Shorts",
+                "narration_template": "猫はこまめに毛づくろいをします。私たちも、帰宅後の手洗いをこまめに。感染症予防の基本は、毎日の小さな習慣です。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_25",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "子どもの咳が止まらない夜 #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "子どもの咳が止まらない夜 #Shorts",
+                "narration_template": "夜中に子どもの咳が続くと、心配で眠れませんよね。症状が気になるときは、小児科のある西田医院へご相談ください。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_26",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "整骨院とリハビリ、何が違うの #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "整骨院とリハビリ、何が違うの #Shorts",
+                "narration_template": "医師の診断のもと、専門職が体の動きを評価して行うのが医療のリハビリです。痛みの原因から見直したい方はご相談を。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_27",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "赤いロープで、痛くない運動 #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "赤いロープで、痛くない運動 #Shorts",
+                "narration_template": "レッドコードは、赤いロープに体を預けて行う運動です。痛みのある方でも無理なく、体幹やバランスを鍛えられます。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_28",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "筋肉の滑りをよくする手技、ISR #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "筋肉の滑りをよくする手技、ISR #Shorts",
+                "narration_template": "体の動かしにくさは、筋肉同士の滑りが悪くなることでも起こります。ISRという手技で、その滑りを整えていきます。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_29",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "木屋瀬で、駐車場15台の医院です #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "木屋瀬で、駐車場15台の医院です #Shorts",
+                "narration_template": "西田医院は北九州市八幡西区木屋瀬にあります。無料駐車場は15台分。お車でも通いやすい場所です。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_30",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "医療と介護をつなぐ、湧水館です #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "医療と介護をつなぐ、湧水館です #Shorts",
+                "narration_template": "治療の先にある、笑顔の暮らしを支えたい。西田医院と湧水館は、医療と介護をひとつにつないで、あなたらしい毎日を守ります。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -1226,6 +811,7 @@ def apply_variation_to_theme(theme, pattern_index=None, cta_index=None):
     t_copy['structure_type'] = v.get('structure_type', 'HOOK → EXPLANATION → CTA')
     t_copy['angle'] = v.get('angle', '')
     t_copy['cta'] = cta
+    t_copy['animal'] = v.get('animal', theme.get('animal', ''))
 
     # タイトルのバリエーション個別化（既存のtitleとangle情報のみを利用）
     if 'title' in v:
@@ -1258,7 +844,7 @@ def get_all_themes():
     return [apply_variation_to_theme(t) for t in THEMES]
 
 # ==============================================================================
-# 本番運用用：72シナリオ確定順次ローテーション選択エンジン (3本/日・24日1巡)
+# 本番運用用：子犬・子猫30シナリオ確定順次ローテーション選択エンジン (3本/日・10日1巡)
 # ==============================================================================
 def select_next_theme(state_file=STATE_FILE_PATH):
     env_theme_id = os.environ.get('THEME_ID', '').strip()
@@ -1271,8 +857,8 @@ def select_next_theme(state_file=STATE_FILE_PATH):
                 return theme_obj
         print(f"[THEME WARNING] THEME_ID '{env_theme_id}' not found in THEMES. Falling back to rotation.")
 
-    total_themes = len(THEMES)  # 24
-    total_scenarios = total_themes * 3  # 72
+    total_themes = len(THEMES)  # 30（子犬・子猫台本）
+    total_scenarios = sum(len(t.get('variations', [])) for t in THEMES)  # 30
 
     if not os.path.exists(state_file):
         selected = THEMES[0]
@@ -1293,8 +879,17 @@ def select_next_theme(state_file=STATE_FILE_PATH):
             last_scenario_index = data.get('last_theme_index', data.get('last_index', -1))
 
         next_scenario_index = (last_scenario_index + 1) % total_scenarios
-        next_theme_index = next_scenario_index % total_themes
-        next_variation_index = next_scenario_index // total_themes
+        # シナリオ番号をテーマ番号・バリエーション番号へ順に割り当てる
+        _acc = 0
+        next_theme_index = 0
+        next_variation_index = 0
+        for _i, _t in enumerate(THEMES):
+            _n = len(_t.get('variations', []))
+            if next_scenario_index < _acc + _n:
+                next_theme_index = _i
+                next_variation_index = next_scenario_index - _acc
+                break
+            _acc += _n
 
         selected = THEMES[next_theme_index]
         theme_obj = apply_variation_to_theme(selected, pattern_index=next_variation_index)
@@ -1302,8 +897,8 @@ def select_next_theme(state_file=STATE_FILE_PATH):
         theme_obj['theme_index'] = next_theme_index
         theme_obj['variation_index'] = next_variation_index
 
-        print(f"[PRODUCTION MODE] 72-Scenario Rotation: Scenario {next_scenario_index+1}/{total_scenarios} "
-              f"(Theme {next_theme_index+1}/{total_themes} [{selected['theme_id']}], Variation {next_variation_index+1}/3)")
+        print(f"[PRODUCTION MODE] Puppy/Kitten Rotation: Scenario {next_scenario_index+1}/{total_scenarios} "
+              f"(Theme {next_theme_index+1}/{total_themes} [{selected['theme_id']}], Variation {next_variation_index+1}/{len(selected.get('variations', []))})")
         return theme_obj
     except Exception as e:
         print(f"[THEME ERROR] Failed to read theme state: {e}. Falling back to initial scenario.")
@@ -1317,7 +912,7 @@ def select_next_theme(state_file=STATE_FILE_PATH):
 def commit_theme_state(theme, state_file=STATE_FILE_PATH):
     # 手動指定時（THEME_ID）は自動ローテーションの進行ポインタを保護するためスキップ
     if theme.get('is_manual', False) or 'scenario_index' not in theme:
-        print(f"[THEME STATE SKIP] Manual execution for theme_id={theme.get('theme_id')}. Skipping rotation state commit to preserve automatic 72-scenario rotation.")
+        print(f"[THEME STATE SKIP] Manual execution for theme_id={theme.get('theme_id')}. Skipping rotation state commit to preserve automatic puppy/kitten rotation.")
         return True
 
     scenario_index = theme.get('scenario_index', 0)
@@ -1353,7 +948,7 @@ def commit_theme_state(theme, state_file=STATE_FILE_PATH):
 # ==============================================================================
 def select_random_test_theme(state_file=TEST_STATE_FILE_PATH):
     """
-    全21テーマをランダムシャッフルし、全テーマを使い切るまで重複なく1つずつ取り出す。
+    全テーマをランダムシャッフルし、全テーマを使い切るまで重複なく1つずつ取り出す。
     さらに、直近の履歴から「同じHOOK TYPE」「同じSTRUCTURE」「同じBG QUERY」が連続しないように
     多次元アンチリピート制御を行ってバリエーションを選定する。
     """
