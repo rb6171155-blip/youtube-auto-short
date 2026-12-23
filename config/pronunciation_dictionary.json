@@ -280,14 +280,26 @@
       "notes": "読み間違え防止のためTTSにはカナ読みを渡す。字幕は元の表記のまま。"
     },
     {
+      "id": "pk_6b",
+      "surface": "木屋瀬東",
+      "reading": "こやのせひがし",
+      "speech_text": "こやのせひがし",
+      "accent_type": "heiban",
+      "context": "地名の読みは推測せず公式の読みで確認する（2026-12-23 ユーザー指摘）",
+      "match_pattern": "木屋瀬東",
+      "replacement": "こやのせひがし",
+      "priority": 97,
+      "notes": "木屋瀬は「こやのせ」。地名・固有名詞は推測で登録せず、公式ふりがな等で確認してから登録する。"
+    },
+    {
       "id": "pk_6",
       "surface": "木屋瀬",
-      "reading": "きやせ",
-      "speech_text": "きやせ",
+      "reading": "こやのせ",
+      "speech_text": "こやのせ",
       "accent_type": "heiban",
       "context": "子犬・子猫台本30本の読み点検（2026-12-23）",
       "match_pattern": "木屋瀬",
-      "replacement": "きやせ",
+      "replacement": "こやのせ",
       "priority": 96,
       "notes": "読み間違え防止のためTTSにはカナ読みを渡す。字幕は元の表記のまま。"
     },
