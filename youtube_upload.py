@@ -13,9 +13,9 @@ from googleapiclient.errors import HttpError
 # ENABLE_SCHEDULED_PUBLISH:
 #   False: 本番「一般公開（public）」モード（予約公開 publishAt を無効化して即時一般公開）
 #   True : 本番運用用「24時間後予約公開（publishAt + private）」モード
-ENABLE_SCHEDULED_PUBLISH = False
+ENABLE_SCHEDULED_PUBLISH = True
 
-# デフォルトのプライバシーステータス（ENABLE_SCHEDULED_PUBLISH = False 時に適用）
+# デフォルトのプライバシーステータス（ENABLE_SCHEDULED_PUBLISH = True 時に適用）
 DEFAULT_PRIVACY_STATUS = 'public'
 # ==============================================================================
 
@@ -134,12 +134,57 @@ def upload_video(youtube, file_path, publish_at=None, title=VIDEO_TITLE, descrip
         print(f"Unexpected error during upload: {e}", file=sys.stderr)
         sys.exit(1)
 
+
+# --- 予約公開スロット割り当て（2026-12-24） ---
+# GitHub Actionsの開始遅れ（数時間）に左右されず、公開時刻を
+# 毎日 09:00 / 12:30 / 20:00 JST に合わせるため、アップロード時に
+# 次の空きスロットを publishAt として予約する。
+# 割り当て済みスロットは state/publish_schedule.json に記録し、
+# 同じスロットへの重複割り当てと過去時刻への予約を防ぐ。
+import json
+from datetime import datetime, timedelta, timezone
+
+JST = timezone(timedelta(hours=9))
+PUBLISH_SLOTS_JST = [(9, 0), (12, 30), (20, 0)]
+PUBLISH_STATE_PATH = os.path.join('state', 'publish_schedule.json')
+
+def next_publish_slot(now=None, last_assigned=None):
+    now = now or datetime.now(timezone.utc)
+    # アップロード完了前に公開時刻が来ないよう30分の余裕を取る
+    earliest = now + timedelta(minutes=30)
+    if last_assigned is not None and last_assigned >= earliest:
+        earliest = last_assigned + timedelta(minutes=1)
+    day = earliest.astimezone(JST).date()
+    for offset in range(0, 8):
+        d = day + timedelta(days=offset)
+        for hh, mm in PUBLISH_SLOTS_JST:
+            slot = datetime(d.year, d.month, d.day, hh, mm, tzinfo=JST)
+            if slot > earliest:
+                return slot
+    raise RuntimeError('no publish slot found')
+
+def assign_publish_slot():
+    last = None
+    if os.path.exists(PUBLISH_STATE_PATH):
+        try:
+            data = json.load(open(PUBLISH_STATE_PATH))
+            if data.get('last_publish_at'):
+                last = datetime.fromisoformat(data['last_publish_at'])
+        except Exception:
+            last = None
+    slot = next_publish_slot(last_assigned=last)
+    os.makedirs('state', exist_ok=True)
+    with open(PUBLISH_STATE_PATH, 'w') as f:
+        json.dump({'last_publish_at': slot.isoformat()}, f, ensure_ascii=False, indent=2)
+    return slot.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
 def main():
     youtube = get_authenticated_service()
 
     # スイッチフラグによるモード判定
     if ENABLE_SCHEDULED_PUBLISH:
-        target_publish_at = PUBLISH_AT if PUBLISH_AT else None
+        target_publish_at = PUBLISH_AT if PUBLISH_AT else assign_publish_slot()
         target_privacy_status = 'private'
         print("[MODE] Scheduled Publish Mode ACTIVE (publishAt enabled, privacyStatus: private)")
     else:
