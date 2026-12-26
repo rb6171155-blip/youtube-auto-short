@@ -27,7 +27,7 @@ OUTPUT_DIR = 'test_output'
 CURRENT_THEME_JSON = os.path.join(OUTPUT_DIR, 'current_theme.json')
 STATE_DIR = 'state'
 USED_VIDEOS_JSON = os.path.join(STATE_DIR, 'used_video_ids.json')
-MAX_USED_HISTORY = 60
+MAX_USED_HISTORY = 300
 
 # ==============================================================================
 # 子犬・子猫検索キーワードプール（台本の animal に合わせて使い分ける）
@@ -283,10 +283,12 @@ def fetch_animal_background_video(output_file_path, animal):
         if len(unused_candidates) >= 10:
             break
 
-    # 優先順位: 未使用の子犬・子猫 > 既使用の子犬・子猫 > 未使用の大人 > 既使用の大人。
+    # 優先順位: 未使用の子犬・子猫 > 未使用の大人 > 既使用の子犬・子猫 > 既使用の大人。
+    # 背景映像の重複を避けるため、既使用の子犬・子猫より未使用の大人を優先する
+    # （2026-12-26 ユーザー指摘：動画が重複した）。
     # 無関係動画への妥協はしない。
-    pool = ([c for c in unused_candidates if c[3]] or [c for c in used_candidates if c[3]]
-            or unused_candidates or used_candidates)
+    pool = ([c for c in unused_candidates if c[3]] or unused_candidates
+            or [c for c in used_candidates if c[3]] or used_candidates)
     if not pool:
         print(f"[PEXELS ERROR] No suitable {animal} video found "
               f"(required word + no NG words + portrait + >=15s). "
