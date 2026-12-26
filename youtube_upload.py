@@ -73,13 +73,9 @@ def upload_video(youtube, file_path, publish_at=None, title=VIDEO_TITLE, descrip
         description = f"{description}\n\n#Shorts"
 
     # 指定ハッシュタグ（自動予約投稿されるYouTube動画の説明文末尾に追加、重複防止・順序厳守）
-    REQUIRED_HASHTAGS = [
-        "#八幡西区", "#木屋瀬", "#北九州", "#リハビリ", "#痛み",
-        "#腰痛", "#膝痛", "#肩痛", "#関節痛", "#通所リハビリ",
-        "#デイケア", "#通所介護", "#小規模多機能", "#介護",
-        "#介護施設", "#地域医療", "#求人", "#介護求人",
-        "#医療求人", "#北九州求人", "#木屋瀬求人", "#Shorts"
-    ]
+    # バズり対策（2026-12-26）: ハッシュタグは15個を超えると全部無効になるため、
+    # 地域と内容に絞って5個までにする。
+    REQUIRED_HASHTAGS = ["#八幡西区", "#木屋瀬", "#北九州", "#健康習慣", "#Shorts"]
     existing_tags = set(re.findall(r'#[^\s#]+', description))
     tags_to_add = [tag for tag in REQUIRED_HASHTAGS if tag not in existing_tags]
     if tags_to_add:
@@ -89,7 +85,7 @@ def upload_video(youtube, file_path, publish_at=None, title=VIDEO_TITLE, descrip
         'snippet': {
             'title': title,
             'description': description,
-            'tags': ['Shorts', '西田医院', 'リハビリ', '介護', '医療']
+            'tags': ['Shorts', '西田医院', '北九州', '木屋瀬', '八幡西区', '健康習慣', '子犬', '子猫', 'リハビリ', '介護']
         },
         'status': {
             'privacyStatus': privacy_status,
