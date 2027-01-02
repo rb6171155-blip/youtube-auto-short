@@ -26,7 +26,7 @@ THEMES = [
                 "angle": "子猫の背景で健康習慣を伝える",
                 "animal": "kitten",
                 "title": "朝起きて、まず伸びをしていますか #Shorts",
-                "narration_template": "猫は起きたらまず体を伸ばします。私たちも朝、ゆっくり伸びをするだけで、固まった体がほぐれやすくなります。{cta}",
+                "narration_template": "朝起きて、まず伸びをしていますか。子猫は起きたら体を伸ばします。私たちもゆっくり伸びをして一日を始めましょう。{cta}",
                 "bg_query": "cute kitten playing",
                 "bg_queries": [
                     "cute kitten playing",
@@ -41,7 +41,7 @@ THEMES = [
         "theme_id": "puppy_kitten_02",
         "category": "子犬・子猫と学ぶ健康習慣",
         "animal": "puppy",
-        "title": "階段で息切れするようになったら #Shorts",
+        "title": "階段で息切れするようになったら、どうしますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
@@ -49,8 +49,8 @@ THEMES = [
                 "structure_type": "HOOK → EXPLANATION → CTA",
                 "angle": "子犬の背景で健康習慣を伝える",
                 "animal": "puppy",
-                "title": "階段で息切れするようになったら #Shorts",
-                "narration_template": "犬は階段も元気に駆け上がります。最近息切れが増えたら、体力のサインかもしれません。無理のない運動から始めましょう。{cta}",
+                "title": "階段で息切れするようになったら、どうしますか #Shorts",
+                "narration_template": "階段で息切れするようになったら、どうしますか。体力の変化に気づく場面です。無理のない運動を専門職と見直しましょう。{cta}",
                 "bg_query": "cute puppy playing",
                 "bg_queries": [
                     "cute puppy playing",
@@ -64,32 +64,8 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_03",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "退院後の体力づくり、何から始める #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "退院後の体力づくり、何から始める #Shorts",
-                "narration_template": "退院したあと、体力が戻らないと不安ですよね。西田医院の通所リハビリでは、専門職と一緒に少しずつ体力を取り戻します。{cta}",
-                "bg_query": "cute puppy playing",
-                "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_04",
-        "category": "子犬・子猫と学ぶ健康習慣",
         "animal": "kitten",
-        "title": "膝が痛くて買い物がおっくうな日 #Shorts",
+        "title": "通いも泊まりも、同じ顔ぶれだと安心ですか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
@@ -97,8 +73,8 @@ THEMES = [
                 "structure_type": "HOOK → EXPLANATION → CTA",
                 "angle": "子猫の背景で健康習慣を伝える",
                 "animal": "kitten",
-                "title": "膝が痛くて買い物がおっくうな日 #Shorts",
-                "narration_template": "猫は軽やかに跳びますが、膝の痛みは日常を重くします。痛む場所だけでなく、歩き方や筋力まで見直すリハビリがあります。{cta}",
+                "title": "通いも泊まりも、同じ顔ぶれだと安心ですか #Shorts",
+                "narration_template": "通いも泊まりも同じ顔ぶれだと安心ですか。小規模多機能は通い・泊まり・訪問が一体化し、同じスタッフが対応します。{cta}",
                 "bg_query": "cute kitten playing",
                 "bg_queries": [
                     "cute kitten playing",
@@ -110,7 +86,151 @@ THEMES = [
         ]
     },
     {
+        "theme_id": "puppy_kitten_04",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "退院して家に帰ったら、体力づくりはどうしますか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "退院して家に帰ったら、体力づくりはどうしますか #Shorts",
+                "narration_template": "退院後の体力づくり、どうしますか。一人で頑張りすぎないことが大切です。通所リハビリで専門職と少しずつ進めましょう。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
         "theme_id": "puppy_kitten_05",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "膝が痛くて買い物がおっくうな日、ありませんか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "膝が痛くて買い物がおっくうな日、ありませんか #Shorts",
+                "narration_template": "膝が痛くて買い物がおっくうな日、ありませんか。痛い場所だけでなく歩き方や筋力まで見直すリハビリがあります。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_06",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "何科に行くか迷ったら、どこへ相談しますか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "何科に行くか迷ったら、どこへ相談しますか #Shorts",
+                "narration_template": "何科に行くか迷ったら、どこへ相談しますか。西田医院には内科・小児科・整形外科があります。まず相談できる場所が安心です。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_07",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "子どもが夜中に熱を出したら、不安になりませんか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "子どもが夜中に熱を出したら、不安になりませんか #Shorts",
+                "narration_template": "子どもが夜中に熱を出したら不安ですよね。西田医院は小児科もあります。気になる症状はまずご相談ください。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_08",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "家族が泊まりを使う日も、知っている顔だと安心ですか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "家族が泊まりを使う日も、知っている顔だと安心ですか #Shorts",
+                "narration_template": "泊まりの日も知っている顔だと安心ですか。小規模多機能は通い・泊まり・訪問が一体化し、同じスタッフが対応します。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_09",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "kitten",
+        "title": "血圧の薬、つい飲み忘れてしまう日はありませんか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "血圧の薬、つい飲み忘れてしまう日はありませんか #Shorts",
+                "narration_template": "血圧の薬、つい飲み忘れてしまう日はありませんか。時間を決めて習慣にしましょう。続くときは主治医に相談を。{cta}",
+                "bg_query": "cute kitten playing",
+                "bg_queries": [
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_10",
         "category": "子犬・子猫と学ぶ健康習慣",
         "animal": "puppy",
         "title": "腰をかばって歩いていませんか #Shorts",
@@ -122,133 +242,13 @@ THEMES = [
                 "angle": "子犬の背景で健康習慣を伝える",
                 "animal": "puppy",
                 "title": "腰をかばって歩いていませんか #Shorts",
-                "narration_template": "腰をかばう歩き方は、別の場所にも負担をかけます。姿勢と体の使い方を見直すことが、腰痛と向き合う第一歩です。{cta}",
+                "narration_template": "腰をかばって歩いていませんか。かばう歩き方は別の場所にも負担をかけます。整形外科と外来リハビリで見直しましょう。{cta}",
                 "bg_query": "cute puppy playing",
                 "bg_queries": [
                     "cute puppy playing",
                     "little puppy running",
                     "puppy playing grass",
                     "baby puppy cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_06",
-        "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "子どもの発熱、夜中に不安なとき #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "子どもの発熱、夜中に不安なとき #Shorts",
-                "narration_template": "子どもが熱を出すと、夜中でも心配になりますよね。西田医院は小児科もあります。気になる症状は、まずご相談ください。{cta}",
-                "bg_query": "cute kitten playing",
-                "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_07",
-        "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "何科に行くか迷ったら #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "何科に行くか迷ったら #Shorts",
-                "narration_template": "どこが悪いのか分からない、そんなときこそ、まず相談できる場所を。内科・小児科・整形外科のある西田医院へどうぞ。{cta}",
-                "bg_query": "cute puppy playing",
-                "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_08",
-        "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "血圧の薬、つい飲み忘れてしまう #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "血圧の薬、つい飲み忘れてしまう #Shorts",
-                "narration_template": "猫は決まった時間にごはんをねだります。お薬も時間を決めて習慣に。飲み忘れが続くときは、主治医に相談してみてください。{cta}",
-                "bg_query": "cute kitten playing",
-                "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_09",
-        "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "ふらつきが増えたら転倒予防を #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "ふらつきが増えたら転倒予防を #Shorts",
-                "narration_template": "犬は元気に走り回りますが、私たちは転ぶと大けがにつながります。足腰の筋力とバランスを、日々の運動で守りましょう。{cta}",
-                "bg_query": "cute puppy playing",
-                "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_10",
-        "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "歩く速度が遅くなった気がしたら #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "歩く速度が遅くなった気がしたら #Shorts",
-                "narration_template": "横断歩道を渡りきるのが大変になっていませんか。歩く速さは体力の目安です。無理のない運動で、歩き続けられる足腰を。{cta}",
-                "bg_query": "cute kitten playing",
-                "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
                 ]
             }
         ]
@@ -256,23 +256,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_11",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "産前産後の腰の痛み、我慢していませんか #Shorts",
+        "animal": "kitten",
+        "title": "ふらつきが増えたら、転ぶ前に何をしますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "産前産後の腰の痛み、我慢していませんか #Shorts",
-                "narration_template": "赤ちゃんのお世話で腰がつらい時期ですよね。西田医院の外来リハビリは、産前産後の体の不調にも対応しています。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "ふらつきが増えたら、転ぶ前に何をしますか #Shorts",
+                "narration_template": "ふらつきが増えたら、転ぶ前に何をしますか。足腰の筋力とバランスが大切です。通所リハビリで専門職と運動を続けましょう。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -280,23 +280,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_12",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "交通事故のあとの首の痛み #Shorts",
+        "animal": "puppy",
+        "title": "デイサービスで笑う時間、想像できますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "交通事故のあとの首の痛み #Shorts",
-                "narration_template": "事故のあと、首や肩の痛みが残ることがあります。自賠責保険でのリハビリも可能です。早めにご相談ください。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "デイサービスで笑う時間、想像できますか #Shorts",
+                "narration_template": "デイサービスで笑う時間、想像できますか。通所介護は体を動かし、人と話し、元気をもらう場所です。湧水館の一日を想像してみてください。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -304,23 +304,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_13",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "肩が上がらなくなってきたら #Shorts",
+        "animal": "kitten",
+        "title": "退院後の暮らし、誰に相談すればいいですか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "肩が上がらなくなってきたら #Shorts",
-                "narration_template": "洗濯物を干すのがつらい、そんな肩の悩みはありませんか。関節の動きと筋肉の使い方を整えるリハビリで、日常を取り戻しましょう。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "退院後の暮らし、誰に相談すればいいですか #Shorts",
+                "narration_template": "退院後の暮らし、誰に相談すればいいですか。居宅介護支援の専門職が介護の計画づくりをお手伝いします。一人で抱え込まないで。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -328,23 +328,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_14",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "家での運動、なかなか続かない #Shorts",
+        "animal": "puppy",
+        "title": "平日は忙しくて受診できない日、ありませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "家での運動、なかなか続かない #Shorts",
-                "narration_template": "一人だと運動は続きにくいものです。通所リハビリなら、専門職と仲間と一緒に、楽しみながら運動習慣がつくれます。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "平日は忙しくて受診できない日、ありませんか #Shorts",
+                "narration_template": "平日は忙しくて受診できない日、ありませんか。西田医院は2027年1月9日から土曜の午後も診療、受付は16時30分までです。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -352,23 +352,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_15",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "デイサービスって、何をするところ #Shorts",
+        "animal": "kitten",
+        "title": "赤ちゃんのお世話で腰がつらい日、我慢していませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "デイサービスって、何をするところ #Shorts",
-                "narration_template": "通所介護は、体を動かして、笑って、元気をもらう場所です。日々の生活を元気にする時間を、湧水館で過ごしませんか。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "赤ちゃんのお世話で腰がつらい日、我慢していませんか #Shorts",
+                "narration_template": "赤ちゃんのお世話で腰がつらい日、我慢していませんか。外来リハビリは産前産後の体の不調にも対応しています。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -376,23 +376,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_16",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "家族の介護、休む時間が取れない #Shorts",
+        "animal": "puppy",
+        "title": "家に来る人も、通いの日と同じ人だと安心ですか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "家族の介護、休む時間が取れない #Shorts",
-                "narration_template": "介護する家族にも、休む時間が必要です。小規模多機能なら、通い・泊まり・訪問をひとつの窓口で柔軟に使えます。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "家に来る人も、通いの日と同じ人だと安心ですか #Shorts",
+                "narration_template": "家に来る人も通いの日と同じ人だと安心ですか。小規模多機能は通い・泊まり・訪問が一体化し、同じスタッフが対応します。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -400,23 +400,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_17",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "退院後、家での生活が心配なとき #Shorts",
+        "animal": "kitten",
+        "title": "洗濯物を干すとき、肩が上がりにくくありませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "退院後、家での生活が心配なとき #Shorts",
-                "narration_template": "退院したあとの暮らし、誰に相談すればいいか迷いますよね。居宅介護支援の専門職が、介護の計画づくりをお手伝いします。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "洗濯物を干すとき、肩が上がりにくくありませんか #Shorts",
+                "narration_template": "洗濯物を干すとき、肩が上がりにくくありませんか。関節の動きと筋肉の使い方を整えるリハビリがあります。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -424,23 +424,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_18",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "土曜の午後も診療が始まります #Shorts",
+        "animal": "puppy",
+        "title": "交通事故のあと、首の痛みが残っていませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "土曜の午後も診療が始まります #Shorts",
-                "narration_template": "お知らせです。2027年1月9日から、西田医院は土曜の午後も診療します。平日は忙しい方も、どうぞご利用ください。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "交通事故のあと、首の痛みが残っていませんか #Shorts",
+                "narration_template": "交通事故のあと、首の痛みが残っていませんか。自賠責保険でのリハビリも可能です。早めにご相談ください。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -448,23 +448,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_19",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "寒い朝、布団から出るのがつらい #Shorts",
+        "animal": "kitten",
+        "title": "もの忘れが増えた気がしたら、どうしますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "寒い朝、布団から出るのがつらい #Shorts",
-                "narration_template": "寒い朝は体が固まっています。起き上がる前に、手足をゆっくり動かしてから。急に起き上がるより、体にやさしい習慣です。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "もの忘れが増えた気がしたら、どうしますか #Shorts",
+                "narration_template": "もの忘れが増えた気がしたら、どうしますか。体を動かしながら頭も使う習慣が大切です。湧水館リハビットセンターで組み合わせています。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -472,23 +472,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_20",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "猫背になっていませんか #Shorts",
+        "animal": "puppy",
+        "title": "家での運動、なかなか続かない日はありませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "猫背になっていませんか #Shorts",
-                "narration_template": "猫の背中はしなやかです。丸まった姿勢は、肩こりや腰痛のもと。姿勢と歩き方の見直しを、リハビリでお手伝いします。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "家での運動、なかなか続かない日はありませんか #Shorts",
+                "narration_template": "家での運動、なかなか続かない日はありませんか。一人だと続きにくいものです。通所リハビリなら専門職と仲間と続けられます。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -496,23 +496,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_21",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "ペットボトルのふたが開けにくい #Shorts",
+        "animal": "kitten",
+        "title": "スマホを見る姿勢、猫背になっていませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "ペットボトルのふたが開けにくい #Shorts",
-                "narration_template": "握る力が弱くなると、日常の小さなことが大変になります。握る運動は、全身の筋力を保つ第一歩にもなります。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "スマホを見る姿勢、猫背になっていませんか #Shorts",
+                "narration_template": "スマホを見る姿勢、猫背になっていませんか。丸まった姿勢は肩こりや腰痛のもとになります。姿勢と歩き方を見直しましょう。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -520,23 +520,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_22",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "もの忘れが増えた気がしたら #Shorts",
+        "animal": "puppy",
+        "title": "咳が長引く日、我慢していませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "もの忘れが増えた気がしたら #Shorts",
-                "narration_template": "年齢のせいと片付けず、体を動かしながら頭も使う習慣を。湧水館リハビットセンターでは、脳トレと運動を組み合わせています。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "咳が長引く日、我慢していませんか #Shorts",
+                "narration_template": "咳が長引く日、我慢していませんか。乾燥する季節は咳の不調が増えます。長引く咳は内科で診察を受けましょう。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -544,23 +544,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_23",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "冬の乾燥、咳が長引くとき #Shorts",
+        "animal": "kitten",
+        "title": "子どもの咳が止まらない夜、心配で眠れませんか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "冬の乾燥、咳が長引くとき #Shorts",
-                "narration_template": "乾燥する季節は、のどや咳の不調が増えます。長引く咳は、我慢せずに受診を。内科でしっかり診察します。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "子どもの咳が止まらない夜、心配で眠れませんか #Shorts",
+                "narration_template": "子どもの咳が止まらない夜、心配で眠れませんか。気になるときは小児科のある西田医院へご相談ください。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -568,23 +568,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_24",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "手洗いは、猫の毛づくろいのように #Shorts",
+        "animal": "puppy",
+        "title": "介護の相談、窓口がひとつだと楽ですか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "手洗いは、猫の毛づくろいのように #Shorts",
-                "narration_template": "猫はこまめに毛づくろいをします。私たちも、帰宅後の手洗いをこまめに。感染症予防の基本は、毎日の小さな習慣です。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "介護の相談、窓口がひとつだと楽ですか #Shorts",
+                "narration_template": "介護の相談、窓口がひとつだと楽ですか。小規模多機能は通い・泊まり・訪問が一体化し、同じスタッフが対応します。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -592,23 +592,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_25",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "子どもの咳が止まらない夜 #Shorts",
+        "animal": "kitten",
+        "title": "赤いロープに体を預ける運動、知っていますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "子どもの咳が止まらない夜 #Shorts",
-                "narration_template": "夜中に子どもの咳が続くと、心配で眠れませんよね。症状が気になるときは、小児科のある西田医院へご相談ください。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "赤いロープに体を預ける運動、知っていますか #Shorts",
+                "narration_template": "赤いロープに体を預ける運動、知っていますか。レッドコードは体を預けて行う運動で、体幹やバランスを見直せます。{cta}",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -616,23 +616,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_26",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "整骨院とリハビリ、何が違うの #Shorts",
+        "animal": "puppy",
+        "title": "体の動かしにくさ、筋肉の滑りが関係しますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "整骨院とリハビリ、何が違うの #Shorts",
-                "narration_template": "医師の診断のもと、専門職が体の動きを評価して行うのが医療のリハビリです。痛みの原因から見直したい方はご相談を。{cta}",
-                "bg_query": "cute kitten playing",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "体の動かしにくさ、筋肉の滑りが関係しますか #Shorts",
+                "narration_template": "体の動かしにくさ、筋肉の滑りが関係しますか。滑りが悪くなると動かしにくくなります。ISRという手技で整えていきます。{cta}",
+                "bg_query": "cute puppy playing",
                 "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
@@ -640,23 +640,23 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_27",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "puppy",
-        "title": "赤いロープで、痛くない運動 #Shorts",
+        "animal": "kitten",
+        "title": "整骨院とリハビリ、何が違うか知っていますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
                 "hook_type": "SCENE",
                 "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子犬の背景で健康習慣を伝える",
-                "animal": "puppy",
-                "title": "赤いロープで、痛くない運動 #Shorts",
-                "narration_template": "レッドコードは、赤いロープに体を預けて行う運動です。痛みのある方でも無理なく、体幹やバランスを鍛えられます。{cta}",
-                "bg_query": "cute puppy playing",
+                "angle": "子猫の背景で健康習慣を伝える",
+                "animal": "kitten",
+                "title": "整骨院とリハビリ、何が違うか知っていますか #Shorts",
+                "narration_template": "整骨院とリハビリ、何が違うか知っていますか。医療のリハビリは医師の診断のもと、専門職が体の動きを評価します。原因から見直したい方はご相談ください。",
+                "bg_query": "cute kitten playing",
                 "bg_queries": [
-                    "cute puppy playing",
-                    "little puppy running",
-                    "puppy playing grass",
-                    "baby puppy cute"
+                    "cute kitten playing",
+                    "little kitten playing",
+                    "kitten playing home",
+                    "baby kitten cute"
                 ]
             }
         ]
@@ -664,32 +664,8 @@ THEMES = [
     {
         "theme_id": "puppy_kitten_28",
         "category": "子犬・子猫と学ぶ健康習慣",
-        "animal": "kitten",
-        "title": "筋肉の滑りをよくする手技、ISR #Shorts",
-        "variations": [
-            {
-                "pattern_id": "PATTERN_PUPPY_KITTEN",
-                "hook_type": "SCENE",
-                "structure_type": "HOOK → EXPLANATION → CTA",
-                "angle": "子猫の背景で健康習慣を伝える",
-                "animal": "kitten",
-                "title": "筋肉の滑りをよくする手技、ISR #Shorts",
-                "narration_template": "体の動かしにくさは、筋肉同士の滑りが悪くなることでも起こります。ISRという手技で、その滑りを整えていきます。{cta}",
-                "bg_query": "cute kitten playing",
-                "bg_queries": [
-                    "cute kitten playing",
-                    "little kitten playing",
-                    "kitten playing home",
-                    "baby kitten cute"
-                ]
-            }
-        ]
-    },
-    {
-        "theme_id": "puppy_kitten_29",
-        "category": "子犬・子猫と学ぶ健康習慣",
         "animal": "puppy",
-        "title": "木屋瀬で、駐車場15台の医院です #Shorts",
+        "title": "車で通うとき、駐車場があると安心ですか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
@@ -697,8 +673,8 @@ THEMES = [
                 "structure_type": "HOOK → EXPLANATION → CTA",
                 "angle": "子犬の背景で健康習慣を伝える",
                 "animal": "puppy",
-                "title": "木屋瀬で、駐車場15台の医院です #Shorts",
-                "narration_template": "西田医院は北九州市八幡西区木屋瀬にあります。無料駐車場は15台分。お車でも通いやすい場所です。{cta}",
+                "title": "車で通うとき、駐車場があると安心ですか #Shorts",
+                "narration_template": "車で通うとき、駐車場があると安心ですか。西田医院は北九州市八幡西区木屋瀬にあり、無料駐車場は15台分です。{cta}",
                 "bg_query": "cute puppy playing",
                 "bg_queries": [
                     "cute puppy playing",
@@ -710,10 +686,10 @@ THEMES = [
         ]
     },
     {
-        "theme_id": "puppy_kitten_30",
+        "theme_id": "puppy_kitten_29",
         "category": "子犬・子猫と学ぶ健康習慣",
         "animal": "kitten",
-        "title": "医療と介護をつなぐ、湧水館です #Shorts",
+        "title": "帰宅後の手洗い、子猫の毛づくろいのようにしていますか #Shorts",
         "variations": [
             {
                 "pattern_id": "PATTERN_PUPPY_KITTEN",
@@ -721,14 +697,38 @@ THEMES = [
                 "structure_type": "HOOK → EXPLANATION → CTA",
                 "angle": "子猫の背景で健康習慣を伝える",
                 "animal": "kitten",
-                "title": "医療と介護をつなぐ、湧水館です #Shorts",
-                "narration_template": "治療の先にある、笑顔の暮らしを支えたい。西田医院と湧水館は、医療と介護をひとつにつないで、あなたらしい毎日を守ります。{cta}",
+                "title": "帰宅後の手洗い、子猫の毛づくろいのようにしていますか #Shorts",
+                "narration_template": "帰宅後の手洗い、していますか。子猫はこまめに毛づくろいをします。私たちも手洗いをこまめにしましょう。{cta}",
                 "bg_query": "cute kitten playing",
                 "bg_queries": [
                     "cute kitten playing",
                     "little kitten playing",
                     "kitten playing home",
                     "baby kitten cute"
+                ]
+            }
+        ]
+    },
+    {
+        "theme_id": "puppy_kitten_30",
+        "category": "子犬・子猫と学ぶ健康習慣",
+        "animal": "puppy",
+        "title": "治療のあとの暮らしまで、支えてほしいですか #Shorts",
+        "variations": [
+            {
+                "pattern_id": "PATTERN_PUPPY_KITTEN",
+                "hook_type": "SCENE",
+                "structure_type": "HOOK → EXPLANATION → CTA",
+                "angle": "子犬の背景で健康習慣を伝える",
+                "animal": "puppy",
+                "title": "治療のあとの暮らしまで、支えてほしいですか #Shorts",
+                "narration_template": "治療のあとの暮らしまで支えてほしいですか。西田医院と湧水館は医療と介護をつなぎ、あなたらしい毎日を支えます。{cta}",
+                "bg_query": "cute puppy playing",
+                "bg_queries": [
+                    "cute puppy playing",
+                    "little puppy running",
+                    "puppy playing grass",
+                    "baby puppy cute"
                 ]
             }
         ]
