@@ -2030,6 +2030,42 @@
       "replacement": "ねこ",
       "priority": 84,
       "notes": "読み間違え防止のためTTSにはカナ読みを渡す。字幕は元の表記のまま。"
+    },
+    {
+      "id": "ittaika",
+      "surface": "一体化",
+      "reading": "いったいか",
+      "speech_text": "いったい化",
+      "accent_type": "heiban",
+      "context": "子犬・子猫台本（2027-01-02見直し）",
+      "match_pattern": "一体化",
+      "replacement": "いったい化",
+      "priority": 90,
+      "notes": "読み間違い防止（2027-01-02台本見直しで追加）"
+    },
+    {
+      "id": "kaobure",
+      "surface": "顔ぶれ",
+      "reading": "かおぶれ",
+      "speech_text": "顔ぶれ",
+      "accent_type": "heiban",
+      "context": "子犬・子猫台本（2027-01-02見直し）",
+      "match_pattern": "顔ぶれ",
+      "replacement": "顔ぶれ",
+      "priority": 90,
+      "notes": "読み間違い防止（2027-01-02台本見直しで追加）"
+    },
+    {
+      "id": "muryo_chushajo",
+      "surface": "無料駐車場",
+      "reading": "むりょうちゅうしゃじょう",
+      "speech_text": "無料駐車場",
+      "accent_type": "heiban",
+      "context": "子犬・子猫台本（2027-01-02見直し）",
+      "match_pattern": "無料駐車場",
+      "replacement": "無料駐車場",
+      "priority": 90,
+      "notes": "読み間違い防止（2027-01-02台本見直しで追加）"
     }
   ],
   "prosody_rules": [
